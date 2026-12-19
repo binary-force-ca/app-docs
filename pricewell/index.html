@@ -23,14 +23,14 @@
 </head>
 <body>
     <h1>Pricewell - Privacy Policy</h1>
-    <p><strong>Last updated:</strong> December 13, 2026</p>
+    <p><strong>Last updated:</strong> December 19, 2026</p>
 
     <p class="lead">Pricewell is a price book: you save the prices you see on shop shelf tags, and later see what you paid before.
     <strong>Your saved prices and photos stay on your phone; our server never keeps them.</strong>
     You sign in with Apple or Google (there is no email-and-password or phone sign-up), and saving and looking up
     prices works offline once you are signed in. The third parties involved are Google,
     which serves the ads, the AI company that
-    reads a price-tag photo when you choose to have one read, and the server that passes the photo on (see "Tag photos and AI" below); on an iPhone, Apple
+    reads a price-tag photo when you choose to have one read, and the server that passes the photo on (see "Tag photos and AI" below); on an iPhone, Apple;
     and the payment service RevenueCat (see "Companies that handle your data" below). With your permission,
     the ads can be personalized; without it they are not.</p>
 
@@ -49,12 +49,12 @@
         <li>You sign in with Apple or Google (see "Your account" below).</li>
         <li>Saved prices stay on your device. Our server keeps your account and a monthly count of
         AI scans (see "Your account" below).
-        It keeps no photo and no price. On an iPhone, for every signed-in account, it also keeps a plan record and a random
+        It keeps no photo and no price. For every signed-in account, it also keeps a plan record and a random
         purchase ID, and RevenueCat keeps a customer record for that ID, even if you never buy anything; your purchase history exists only after you buy
-        something (see "Purchases (iPhone)" below).</li>
+        something (see "Purchases" below).</li>
         <li>We cannot see your saved data. Nobody can retrieve it from us, because we never keep it.
-        The one exception is a tag photo, or on an iPhone the text of a spoken price, that you choose to have read by AI: it passes through our server on its way to the
-        AI company and is not kept (see "Tag photos and AI" and "Saying a price (iPhone)" below), and only after you agree.</li>
+        The one exception is a tag photo, or the text of a spoken price, that you choose to have read by AI: it passes through our server on its way to the
+        AI company and is not kept (see "Tag photos and AI", "Saying a price (iPhone)" and "Saying a price (Android)" below), and only after you agree.</li>
         <li>Saving, looking up and comparing prices works offline once you are signed in. Signing in, the banner ad and reading a tag photo with AI
         need a connection; you can always type a price by hand instead.</li>
     </ul>
@@ -68,9 +68,9 @@
     <ul>
         <li><strong>Supabase</strong> hosts our server in Canada (Canada Central): your account and the records described in "Your account" below.</li>
         <li><strong>OpenAI</strong> reads a tag photo, or the text of a spoken price, that you choose to send (see "Tag photos and AI" below).</li>
-        <li><strong>Google</strong> serves the ads through Google AdMob (see "Advertising" below) and, if you sign in with Google, provides that sign-in.</li>
+        <li><strong>Google</strong> serves the ads through Google AdMob (see "Advertising" below), if you sign in with Google, provides that sign-in and, on Android, in-app purchases through Google Play, speech recognition when you say a price (see "Saying a price (Android)" below) and the Play Integrity check described in "Security checks and cost records" below.</li>
         <li><strong>Apple</strong> provides Sign in with Apple, the App Attest and DeviceCheck checks, in-app purchases and, when your iPhone can't do it itself, speech recognition.</li>
-        <li><strong>RevenueCat</strong> tells our server what you bought on an iPhone (see "Purchases (iPhone)" below).</li>
+        <li><strong>RevenueCat</strong> tells our server what you bought (see "Purchases" below).</li>
     </ul>
     <p>Supabase, OpenAI and RevenueCat process data for us, and each of them gives that data the same or equal protection as this policy.
     Apple and Google handle the data of their sign-in and their ads under their own privacy policies:
@@ -132,6 +132,28 @@
         entries too.</li>
     </ul>
 
+    <!-- DRAFT for the owner's review (android-voice F4-AC5). Version-qualified like the Android section (O18: "From the first Android version on Google Play"). The words are tied to i18n/locales/en.json and capture/aiVendor.ts by __tests__/app/privacyTies.test.ts. -->
+    <h2>Saying a price (Android)</h2>
+    <p>From the first Android version on Google Play, instead of photographing a tag you can tap the microphone on the home screen and say one product's
+    price, on an Android phone that has Google's speech service. The app asks for microphone access the first time you start listening, never earlier. Agreeing on the AI consent screen covers both tag photos
+    and spoken prices, whether you reach it from the microphone or from Scan.</p>
+    <ul>
+        <li><strong>Where your speech goes.</strong> Your phone turns what you say into text. When your language is installed for on-device recognition, this happens on the phone and the
+        sound does not leave it. When it is not, Google's speech service, a separate app on your phone that Pricewell asks through Android's speech recognition feature, may turn it into text on
+        Google's servers, under Google's privacy policy. The screen says which of the two is used while you speak. Pricewell contains no speech recognition library and never records the sound.</li>
+        <li><strong>What Pricewell receives.</strong> Only the text, and today's date, so the AI can tell which day an offer's end such as "until Sunday" means; our server does not log or
+        keep the date. You see the text first and can correct it; it is sent only after you tap "Fill in the price", through
+        our server in Canada to OpenAI, whose AI turns it into the form. The whole text goes, including anything you said besides the price, so say only what belongs
+        on the price. Pricewell never receives, records or keeps the sound. It does not keep the text either: the server passes it to the AI and writes no copy, and
+        the app does not save it with the price. For a spoken entry, the server's log adds only that the entry was spoken and whether it was recognised on the phone or
+        by Google's speech service. If Location is on, the place is saved with the price exactly as for a scanned tag.</li>
+        <li><strong>At OpenAI.</strong> The text is handled like a tag photo: OpenAI may process it in other countries and does not use it to train its models.
+        We ask OpenAI not to store the request; by default its API keeps requests in abuse-monitoring logs for up to 30 days.</li>
+        <li><strong>Your free scans.</strong> A spoken entry counts as one AI scan of your monthly free scans, also when it turns out to hold no price.</li>
+        <li><strong>Turning it off.</strong> Android Settings, Apps, Pricewell, Permissions, Microphone. Turning off AI tag reading in the app's Settings stops spoken
+        entries too.</li>
+    </ul>
+
     <!-- DRAFT for the owner's review (capture-metadata). Version-qualified. The Play and App Store answers are confirmed at store prep. -->
     <h2>Location and stores</h2>
     <p>Pricewell can remember where you saw a price, so that the next time you scan in the same
@@ -151,7 +173,8 @@
         and you can change it.</li>
         <li><strong>Open in Maps.</strong> When you tap "Open in Maps" on a saved price, its place is passed to your maps app. Nothing is sent until you tap.</li>
         <li><strong>A photo you choose.</strong> If a photo you pick carries its own location and Location is on, the app reads it on your phone to record
-        where the price was seen. The photo's location is never uploaded: the photo sent for reading has its location removed first.</li>
+        where the price was seen. The photo's location is never uploaded: the photo sent for reading has its location removed first. On Android, the app does not ask for the
+        permission that would let it read a photo's location, so it reads none there.</li>
         <li><strong>Approximate location.</strong> If you give the app only an approximate location, it saves a city-level place and shows it as "Near" a place;
         it does not suggest a store from it.</li>
         <!-- DRAFT for the owner's review (cheaper-before). Version-qualified. -->
@@ -177,9 +200,16 @@
         all deleted accounts that has no ID.</li>
         <li><strong>Your prices stay on your phone.</strong> Signing out (Settings) does not delete them. After you sign out, the app asks for your OK to read
         tags with AI again, so that a different person signing in on the same phone is asked too.</li>
-        <li><strong>Limits.</strong> Some accounts can have their own limits, for example for testers or when you have asked us for help.</li>
+        <li><strong>Gift scans.</strong> We may give an account extra AI scans, for example a tester or a friend of Pricewell. The server keeps the number of gift scans left and a short log
+        of each change: when it was made, how many scans, and a short note that we write about who they are for and why. The log holds no photo and no price. Gift scans are used after your
+        free and bonus scans, do not expire, and are removed with your account when you use Delete my data.</li>
+        <li><strong>The day of your last scan.</strong> The server keeps one day (the UTC date) for your account: the day of your last AI scan that counted. We use it to see which accounts are still
+        in use, in a list that only the people who run Pricewell can open. It holds no time of day, no photo and no price, and it is removed with your account when you use Delete my data.</li>
         <li><strong>Apple and Google.</strong> They know that you signed in to Pricewell, under their own privacy policies. We do not receive your Apple or Google
         password, and we never post to your account.</li>
+        <!-- android-integrity design v3 O16: the account's random ID is in eight backed-up app-storage rows (the scans cache, the deletion mark, ...). -->
+        <li>Your phone's backup can include your account's random ID (not your email or your name), so a restored phone knows which saved
+        settings belong to which account; Delete my data removes it from the phone.</li>
     </ul>
 
     <!-- DRAFT for the owner's review (accounts-b, F6-B). Version-qualified. Publish ONLY at A11 together with the build that contains it. The reduction is
@@ -209,24 +239,29 @@
         bonus.</li>
     </ul>
 
-    <!-- DRAFT for the owner's review (purchases, F6-AC1). Version-qualified; iPhone only. Publish ONLY with the build that contains the purchases and after the
-         server steps of supabase/README.md "Purchases". The wording is tied to the code, the migrations and the app's own texts by __tests__/app/privacyTies.test.ts. -->
-    <h2>Purchases (iPhone)</h2>
-    <p>On an iPhone, you can buy "Remove ads" (once) or a Pro subscription (monthly or yearly) in Pricewell. Apple takes the
-    payment and keeps your payment details: we never see your card or your Apple ID. Pro gives you more AI scans each month and removes the ads; "Remove ads" only removes the ads.</p>
+    <!-- DRAFT for the owner's review (purchases, F6-AC1; Android purchases, F7-AC1). Version-qualified. Publish ONLY with the build that contains the purchases and after the
+         server steps of supabase/README.md "Purchases"; the Android sentences are written to be true before and after the first Android version (android-store-prep F5, O18: "From the first Android version on Google Play, ...").
+         The wording is tied to the code, the migrations and the app's own texts by __tests__/app/privacyTies.test.ts. -->
+    <h2>Purchases</h2>
+    <p>You can buy "Remove ads" (once) or a Pro subscription (monthly or yearly) in Pricewell. On an iPhone, Apple takes the
+    payment and keeps your payment details: we never see your card or your Apple ID. On Android, Google Play takes the payment and keeps your payment details:
+    we never see your card or your Google Play payment details. Pro gives you more AI scans each month and removes the ads; "Remove ads" only removes the ads.
+    A subscription is managed in the store where you bought it, and Restore finds the purchases of your Apple ID or of your Google account.</p>
     <ul>
-        <li><strong>RevenueCat.</strong> To know what you bought, the app uses RevenueCat, a payment service. RevenueCat receives your purchase information from Apple (what you
-        bought, when, and when it ends) and, as with any online service, your IP address. On an iPhone this starts when you sign in, before any purchase: our server makes
+        <li><strong>RevenueCat.</strong> To know what you bought, the app uses RevenueCat, a payment service. RevenueCat receives your purchase information from Apple or Google Play (what you
+        bought, when, and when it ends) and, as with any online service, your IP address. This starts when you sign in, before any purchase: our server makes
         the random purchase ID and a plan record for your account, and the app opens a customer record for that ID at RevenueCat, which also sees your IP address. What you
         bought exists there only after you buy something. It knows your account only by a <strong>random purchase ID</strong> that our server makes
-        for it. This ID is not your Support ID, it is not shown in the app, and it is not your name, your email, your Apple ID or your sign-in ID. RevenueCat's own policy
+        for it. This ID is not your Support ID, it is not shown in the app, and it is not your name, your email, your Apple ID, your Google account or your sign-in ID. RevenueCat's own policy
         applies to what it holds: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</li>
         <li><strong>What our server keeps.</strong> For each account: whether it has Pro, when the current period ends, when we last checked with RevenueCat, and the random
         purchase ID. Our server asks RevenueCat about your purchases itself, so that nobody can claim Pro by changing the app. This is removed when you use Delete my data. The
         cost record of each tag reading (see below) also notes whether the reading was on the Pro plan; it holds no ID.</li>
         <li><strong>Ads.</strong> With "Remove ads" or Pro, the app shows no ad, and from the next time it starts it does not start Google's ad code at all.</li>
         <li><strong>Deleting your data.</strong> Delete my data also deletes your customer at RevenueCat. It does <strong>not</strong> cancel a subscription: your subscription stays with
-        Apple and keeps renewing until you cancel it in your Apple ID's subscriptions. If RevenueCat can't be reached when you delete your data, we keep only the random purchase ID
+        Apple and keeps renewing until you cancel it in your Apple ID's subscriptions. A subscription bought on Android stays with Google Play and keeps renewing until
+        you cancel it in Google Play's subscriptions. Deleting your data doesn't cancel your Pro subscription. Cancel it where you bought it, in your Apple ID's or Google Play's
+        subscriptions, to stop the charges. If RevenueCat can't be reached when you delete your data, we keep only the random purchase ID
         (linked to nothing else on our server) in a deletion list, and the deletion is retried automatically every day until RevenueCat accepts it; then the ID leaves the list.
         Nothing removes an ID from this list except RevenueCat's acceptance.</li>
     </ul>
@@ -254,6 +289,17 @@
     iPhone (Apple's App Attest check). For that, the app creates a key on your iPhone once; Apple vouches for it, and our server stores that key's public part, a counter
     that goes up with each scan, and the time of the last check, tied to your account. They hold no photo, no price and nothing about you, and Delete my data
     removes them from our server with the account. If a phone cannot be checked, the app still works: it may have a smaller free limit for a while, and the app says so.</p>
+    <!-- DRAFT for the owner's review (android-integrity F1-AC15). Version-qualified: publish ONLY with the first Android build that asks Google (Play Integrity), after the
+         migration 20261218000000 and the read-tag deploy. Tied to the code by __tests__/app/privacyTies.test.ts. -->
+    <p>From the first Android version that includes this check, on an Android phone the app asks Google Play to confirm that each AI scan comes from Pricewell installed from Google Play
+    on a genuine phone (Google's Play Integrity check). For that, the app sends Google a request code made from your scan, and our server asks Google to read the answer; Google handles that under its own privacy policy.
+    Our server keeps only the outcome of the check as plain words in the anonymous cost record described below (for example "genuine phone" or "device not recognized"), and a daily count per account of how many checks it asked for.
+    That record holds no photo, no price and no way to tell which phone it came from. If the check cannot be done, the app still works: it may have a smaller free limit for a while, and the app says so.</p>
+    <!-- DRAFT for the owner's review (android-integrity F3-AC6, C5 closed by D16; design v3 section 10). True for every install of this build and later: no Android version was
+         released before it, so it has no version qualifier. Tied to the code by __tests__/app/privacyTies.test.ts. -->
+    <p>On an Android phone the app keeps your sign-in only in Android's secure storage, set to stay out of Google's backup and out of the transfer to a new phone,
+    so on a new or restored phone you sign in again. If that storage cannot be used on your phone, the app keeps your sign-in in memory only until you close the
+    app, and you sign in again the next time you open it; it is never written to regular app storage or into a backup. Delete my data removes it.</p>
     <p>Our server also keeps a cost record of each tag reading: the day, which model read the tag, how long the reading took,
     how many words the model used, what the reading cost, and how it ended. This record has no ID, no IP address, no photo and no price in it, so it cannot be linked to
     you, and it is kept without a time limit.</p>
@@ -271,8 +317,9 @@
         <li><strong>Apple and Google.</strong> If you signed in with Apple, Pricewell asks Apple to cancel the sign-in, as Apple requires. If you signed in with
         Google, the app asks Google to revoke its access. Both are best effort: if they fail, the account on our server is still deleted, and you can remove
         Pricewell yourself in your Apple or Google account settings.</li>
-        <li><strong>Purchases (iPhone).</strong> Delete my data also deletes your customer at RevenueCat and the plan record on our
-        server. It does not cancel a subscription (see "Purchases (iPhone)" above), and Apple keeps its own record of purchases made with your Apple ID. If RevenueCat can't be
+        <li><strong>Purchases.</strong> Delete my data also deletes your customer at RevenueCat and the plan record on our
+        server. It does not cancel a subscription, wherever you bought it (see "Purchases" above): it stays with Apple or Google Play and keeps renewing until you cancel it there.
+        Apple keeps its own record of purchases made with your Apple ID, and Google Play of purchases made with your Google account. If RevenueCat can't be
         reached, only the random purchase ID is kept in a deletion list until RevenueCat accepts the deletion.</li>
         <li><strong>Without the app.</strong> If you cannot open the app, write to us from the email address of your account, or give the Support ID shown in Settings (see the support page), and we will delete it.</li>
         <li><strong>Older test versions.</strong> Test versions before 1.0 used an anonymous ID instead of an account. Signing in did not delete it; Pricewell
@@ -288,6 +335,7 @@
         and, on an iPhone, Apple's DeviceCheck mark for that iPhone, which holds no ID, marks the month in which an account last
         started using free scans on it and, since the welcome bonus, whether that iPhone has had it. Delete my data cannot remove Apple's mark.</li>
         <li><strong>Purchases made with your Apple ID.</strong> They stay with Apple, and a subscription keeps renewing until you cancel it.</li>
+        <li><strong>Purchases made with your Google account.</strong> They stay with Google Play, and a subscription keeps renewing until you cancel it.</li>
         <li><strong>Sign-in records.</strong> The server's authentication service also logs sign-in events with your account ID (and, for the older test versions, with the anonymous ID). These
         records are not part of the data above; they are kept only for the same log period (up to 7 days) and then deleted.</li>
         <li><strong>If the app can't confirm the deletion.</strong> If the app can't even reach our server to start the request (for example no sign-in could be refreshed), nothing is
@@ -307,13 +355,13 @@
         as part of your account if Apple or Google shares them (see "Your account" above), and we never ask you to type them</li>
         <li>your location, on our servers. The place you allow is kept on your phone only (see "Location and stores" above). (Google may estimate a
         coarse location from your IP address to serve an ad; see Advertising below.)</li>
-        <li>your contacts or health data, or your photo library. On an iPhone, the app listens through the microphone only while you say a price, and you see what was heard before anything is sent (see "Saying a price (iPhone)" below); it never listens at any other time. The app can open your camera to photograph a price tag (see "Tag photos and AI" below); it never reads your photo library: when you choose a photo, the system's own picker hands the app only the photo you pick.</li>
+        <li>your contacts or health data, or your photo library. On an iPhone or an Android phone, the app listens through the microphone only while you say a price, and you see what was heard before anything is sent (see "Saying a price (iPhone)" and "Saying a price (Android)" below); it never listens at any other time. The app can open your camera to photograph a price tag (see "Tag photos and AI" below); it never reads your photo library: when you choose a photo, the system's own picker hands the app only the photo you pick.</li>
         <li>usage analytics or crash reports of our own. The app contains no analytics, telemetry
         or crash-reporting SDK of our own, apart from the companies named on this page (see Advertising below for what Google's ad SDK collects,
-        and "Purchases (iPhone)" for RevenueCat).</li>
+        and "Purchases" for RevenueCat).</li>
     </ul>
-    <p>The permissions the app asks for are Apple's tracking permission (see Tracking below) and camera access (the first time you open the camera screen,
-    only to photograph a price tag). It also asks for location access while you use the app (once, to remember the store; see "Location and stores"). On an iPhone, it asks for microphone and speech recognition access the first time you say a price, and never earlier (see "Saying a price (iPhone)"). It never asks for contacts, photo-library or notification access, or for location in the background. The app also uses short vibrations (haptics) and sounds, which need no permission.</p>
+    <p>The permissions the app asks for are, on an iPhone, Apple's tracking permission (see Tracking below) and, on both phones, camera access (the first time you open the camera screen,
+    only to photograph a price tag). It also asks for location access while you use the app (once, to remember the store; see "Location and stores"). On an iPhone, it asks for microphone and speech recognition access the first time you say a price, and never earlier (see "Saying a price (iPhone)"); on Android it asks for microphone access the first time you start listening, and never earlier (see "Saying a price (Android)"). It never asks for contacts, photo-library or notification access, or for location in the background. The app also uses short vibrations (haptics) and sounds, which need no permission.</p>
 
     <h2>If you email us</h2>
     <p>If you email us for support or to report an ad, we receive your email address and what you
@@ -324,7 +372,7 @@
 
     <h2>Advertising</h2>
     <p>Pricewell is free and supported by <strong>one banner ad</strong> at the bottom of the screen,
-    served by <strong>Google AdMob</strong>, unless you buy "Remove ads" or Pro on an iPhone. <strong>On an iPhone</strong>, when you are nearly out of free AI scans, the app may
+    served by <strong>Google AdMob</strong>, unless you buy "Remove ads" or Pro. <strong>On an iPhone</strong>, when you are nearly out of free AI scans, the app may
     offer a video ad that you can choose to watch for extra scans for the current month, also served by Google AdMob. The video never starts by itself.</p>
 
     <!-- DRAFT for the owner's review (rewarded-admin-pro, F1.4). Version-qualified. Publish ONLY with the build that contains it. The words are tied to the server's retention by
@@ -377,11 +425,14 @@
     your choice later from Settings › Ads and privacy › Privacy choices. Without consent, Google
     serves only non-personalized or limited ads, and the app works the same either way.</p>
 
+    <!-- android-store-prep F5 (DRAFT for the owner's review). Version-qualified so it is true before and after the first Android release; the facts are tied to the code by
+         __tests__/app/privacyTies.test.ts and listed with file:line in .workflow/features/android-store-prep/04-impl-notes.md. -->
     <h2>Android</h2>
-    <p>Pricewell for Android is coming later. It will work the same way: the same account, the same data kept on your phone and the same
-    one banner; saying a price, purchases and video ads for extra scans are on iPhone only for now. This page will be updated before the Android version is
-    released. The points below describe that version.</p>
+    <p>From the first Android version on Google Play, Pricewell works the same way on an Android phone as on an iPhone: the same account, the same data kept on your phone and the same
+    one banner ad. "Remove ads" and Pro are bought through Google Play (see "Purchases" above). Saying a price works on an Android phone that has Google's speech service (see "Saying a price (Android)" above). Video ads for extra scans and the Apple Watch app are on iPhone only.
+    The points below describe that version.</p>
     <ul>
+        <li><strong>Signing in.</strong> On Android you sign in with Google only (see "Your account" above); Sign in with Apple is on iPhone only. There is no email or phone sign-up.</li>
         <li><strong>What Google's ad SDK collects on Android.</strong> According to Google's data
         disclosure for its Android Mobile Ads SDK, it collects and shares, for advertising, analytics and
         fraud prevention: your device's IP address, which may be used to estimate its general location;
@@ -390,20 +441,23 @@
         transit. This is collected by Google, not by us.</li>
         <li><strong>Advertising ID.</strong> The app uses Android's advertising ID for ads, as
         Google's SDK does; you can reset or delete it in Settings › Google › Ads.</li>
+        <li><strong>Google Play.</strong> Purchases go through Google Play, which takes the payment (see "Purchases" above), and on each AI scan the app asks Google Play to confirm the scan comes from
+        Pricewell installed from Google Play (Google's Play Integrity check, see "Security checks and cost records" above).</li>
+        <li><strong>The address lookup.</strong> On Android the phone's own map service is Google's: it receives the coordinates for the lookup, under its own privacy policy (see "Location and stores" above).</li>
         <li><strong>Permissions.</strong> The app has install-time permissions that never show a prompt:
-        internet and network state (for signing in, the banner and reading a tag photo with AI), vibration (for haptics), and the ones Google's
+        internet and network state (for signing in, the banner and reading a tag photo with AI), Google Play's billing permission (so you can buy through Google Play), vibration (for haptics), the ones Google's
         and Android's own libraries need to run briefly in the background (wake lock and a foreground
-        service). It also has the camera permission, which asks you the first time you open the camera screen (for photographing price tags). It also has the foreground location permission, which asks you once while you use the app (for remembering the store). It has no
-        background location, storage, overlay, microphone, contacts or notification permission (saying a price is an iPhone feature; Android has no microphone permission).</li>
+        service), and the two biometric permissions that one of the libraries adds (the app never asks for your fingerprint or face). It also has the camera permission, which asks you the first time you open the camera screen (for photographing price tags). It also has the foreground location permission, which asks you once while you use the app (for remembering the store). It has no
+        background location, storage, overlay, contacts or notification permission. It has the microphone permission, which asks you the first time you start listening to say a price (see "Saying a price (Android)" above); it never listens at any other time.</li>
         <li><strong>Backups.</strong> Android may include the app's data in your phone's own backup to your
-        Google account, and restore it when you set up a new phone. That backup is governed by Google's
-        privacy policy, not this one. We never receive it.</li>
+        Google account, and restore it when you set up a new phone. Your sign-in is not part of it: it is kept in Android's secure storage, set to stay out of that backup (see "Security checks and cost records" above).
+        That backup is governed by Google's privacy policy, not this one. We never receive it.</li>
     </ul>
     <p>Google's data disclosure for its Android Mobile Ads SDK:
     <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">developers.google.com/admob/android/privacy/play-data-disclosure</a></p>
 
     <h2>Children</h2>
-    <p>Pricewell is a general-audience app, not directed at children. The app has no chat or sharing, its sign-in is Apple's or Google's (see "Your account" above), it never asks anyone for personal information, and we do not knowingly collect
+    <p>Pricewell is a general-audience app, not directed at children. The app has no chat or sharing, its sign-in is Apple's or Google's (see "Your account" above), it asks for no personal information beyond that sign-in, and we do not knowingly collect
     personal information from children. If you think a child has emailed us personal information, write
     to us and we will delete it.</p>
 
