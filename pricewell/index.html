@@ -23,7 +23,7 @@
 </head>
 <body>
     <h1>Pricewell - Privacy Policy</h1>
-    <p><strong>Last updated:</strong> December 19, 2026</p>
+    <p><strong>Last updated:</strong> December 21, 2026</p>
 
     <p class="lead">Pricewell is a price book: you save the prices you see on shop shelf tags, and later see what you paid before.
     <strong>Your saved prices and photos stay on your phone; our server never keeps them.</strong>
@@ -193,16 +193,17 @@
         <li><strong>What our server keeps.</strong> The account ID that Apple or Google gives us for you; your email address, if you share it (Apple may
         give a private relay address instead); with Google, your name and the link to your profile picture; with Apple, a token that Apple gives us at sign-in,
         which we use only to cancel Apple's sign-in when you delete your data (Apple requires this); the number of AI scans you used each month and what they
-        cost us (how many readings and the cost); whether you got the welcome bonus, how many of its scans you used and when it ends; the extra scans you got from video ads this month, and for 35 days the record of each ad reward; and, on an iPhone, whether your first scan of a month was on an iPhone that another account had already used
+        cost us (how many readings and the cost); whether you got the welcome bonus, how many of its scans you used and when it ends; how many extra scans that don't reset (from video ads and gifts) you have left, with a short log of each change to that number; for 35 days the full record of each ad reward; and, on an iPhone, whether your first scan of a month was on an iPhone that another account had already used
         that month (deleted on the 1st of the second month after). It keeps no photo and no price.</li>
         <li><strong>How long.</strong> All of this is kept for as long as your account exists and is removed when you use Delete my data, except three things
         described in "Keeping the free scans fair" below: a one-way code with this month's scan count, a second one-way code if you got the welcome bonus, and what your scans cost, which joins one monthly total of
         all deleted accounts that has no ID.</li>
         <li><strong>Your prices stay on your phone.</strong> Signing out (Settings) does not delete them. After you sign out, the app asks for your OK to read
         tags with AI again, so that a different person signing in on the same phone is asked too.</li>
-        <li><strong>Gift scans.</strong> We may give an account extra AI scans, for example a tester or a friend of Pricewell. The server keeps the number of gift scans left and a short log
-        of each change: when it was made, how many scans, and a short note that we write about who they are for and why. The log holds no photo and no price. Gift scans are used after your
-        free and bonus scans, do not expire, and are removed with your account when you use Delete my data.</li>
+        <li><strong>Extra scans that don't reset.</strong> Scans you get by watching a video ad, and scans we may give an account (for example a tester or a friend of Pricewell), go into one balance.
+        The server keeps the number of scans left and a short log of each change: when it was made, how many scans, and a short note (for a video, that it came from a video ad; for a gift, what we
+        write about who it is for and why). For each video this log keeps the time and the number of scans for as long as your account exists. The log holds no photo and no price. These scans are
+        used after your free and bonus scans, do not expire, and are removed with your account when you use Delete my data.</li>
         <li><strong>The day of your last scan.</strong> The server keeps one day (the UTC date) for your account: the day of your last AI scan that counted. We use it to see which accounts are still
         in use, in a list that only the people who run Pricewell can open. It holds no time of day, no photo and no price, and it is removed with your account when you use Delete my data.</li>
         <li><strong>Apple and Google.</strong> They know that you signed in to Pricewell, under their own privacy policies. We do not receive your Apple or Google
@@ -372,15 +373,16 @@
 
     <h2>Advertising</h2>
     <p>Pricewell is free and supported by <strong>one banner ad</strong> at the bottom of the screen,
-    served by <strong>Google AdMob</strong>, unless you buy "Remove ads" or Pro. <strong>On an iPhone</strong>, when you are nearly out of free AI scans, the app may
-    offer a video ad that you can choose to watch for extra scans for the current month, also served by Google AdMob. The video never starts by itself.</p>
+    served by <strong>Google AdMob</strong>, unless you buy "Remove ads" or Pro. <strong>From version 1.1.0 on, on iPhone and Android</strong>, the app may
+    offer a video ad that you can choose to watch for extra scans, also served by Google AdMob. Those scans don't expire. The video never starts by itself.</p>
 
     <!-- DRAFT for the owner's review (rewarded-admin-pro, F1.4). Version-qualified. Publish ONLY with the build that contains it. The words are tied to the server's retention by
          __tests__/app/privacyTies.test.ts. -->
     <p>When you finish such an ad, Google's server sends ours a signed notice with Google's number for that reward, the ad unit, and a random code the app passed to Google
     with the ad request. The code changes at least every 3 hours and is not your account ID, your Support ID or a device ID. Our server uses it only to add the scans to your
     account; it keeps the code, Google's number, the day and the number of scans with your account for 35 days (for the limits and so a scan is never added twice), and daily
-    counts with no ID.</p>
+    counts with no ID. After that, the short log of your extra scans still holds the time and the number of scans of each video for as long as your account exists
+    (see "Extra scans that don't reset" above).</p>
     <p>To serve ads, Google's Mobile Ads SDK collects and processes certain information. According to
     Google's own data disclosure for the iOS SDK, it may collect the following (for Android, see Android
     below):</p>
@@ -429,7 +431,7 @@
          __tests__/app/privacyTies.test.ts and listed with file:line in .workflow/features/android-store-prep/04-impl-notes.md. -->
     <h2>Android</h2>
     <p>From the first Android version on Google Play, Pricewell works the same way on an Android phone as on an iPhone: the same account, the same data kept on your phone and the same
-    one banner ad. "Remove ads" and Pro are bought through Google Play (see "Purchases" above). Saying a price works on an Android phone that has Google's speech service (see "Saying a price (Android)" above). Video ads for extra scans and the Apple Watch app are on iPhone only.
+    one banner ad. "Remove ads" and Pro are bought through Google Play (see "Purchases" above). Saying a price works on an Android phone that has Google's speech service (see "Saying a price (Android)" above). From version 1.1.0 on, video ads for extra scans work on an Android phone too (see "Advertising" above). The Apple Watch app is on iPhone only.
     The points below describe that version.</p>
     <ul>
         <li><strong>Signing in.</strong> On Android you sign in with Google only (see "Your account" above); Sign in with Apple is on iPhone only. There is no email or phone sign-up.</li>
