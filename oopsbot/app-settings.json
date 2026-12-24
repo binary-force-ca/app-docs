@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "apps": {
+    "ca.binaryforce.oopsbot": {
+      "android": { "recommendedBuild": 0, "requiredBuild": 0 },
+      "ios": { "recommendedBuild": 0, "requiredBuild": 0 }
+    }
+  }
+}

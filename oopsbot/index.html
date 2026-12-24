@@ -20,11 +20,12 @@
 
     <p class="lead">Oops Bot: Tic Tac Toe is a game of tic-tac-toe against Oops, a small cartoon robot.
     <strong>The app itself collects nothing about you and sends nothing to us.</strong>
-    It has no account and no server, and the game works offline. The only third party involved is
-    Google, which serves the one banner ad at the bottom of the screen. In Android version 1.0.0 every ad request is tagged as child-directed, rated G and non-personalized, and the app does not
+    It has no account, we run no server for it, and the game works offline. Google serves the one banner ad at the bottom of the
+    screen. From version 2.2.0 the phone app also reads one small public file from our pages on GitHub, to learn whether it should
+    ask you to update (see "Update check"). In Android version 1.0.0 every ad request is tagged as child-directed, rated G and non-personalized, and the app does not
     track you. From version 1.2.0, if you allow it, the ad can match your interests; if you don't, or where the law
     asks first, it doesn't. The game is the same either way. The Apple Watch app has no ads and no tracking.</p>
-    <p>This page covers every version. Where something changed in 1.2.0, 2.0.0 or 2.1.0, the section says which version it describes.
+    <p>This page covers every version. Where something changed in 1.2.0, 2.0.0, 2.1.0 or 2.2.0, the section says which version it describes.
     Your version is shown at the end of the app's Settings, under About.</p>
 
     <h2>Information the app stores</h2>
@@ -40,18 +41,36 @@
         <li>from version 2.1.0 on phones: up to four moves of Oops's that lost to you, so that the Sharp and Genius levels
         don't play them again, and, with your score, how many games you have won on Genius. <strong>Reset statistics</strong>
         in the app clears both.</li>
+        <li>from version 2.2.0 on phones: the last answer of the update check (two app version numbers and when it was asked), and, if
+        you chose "Later", for which version and when.</li>
     </ul>
     <p>A game in progress is not saved.</p>
     <ul>
         <li>There is no account, no sign-up and no login.</li>
-        <li>There is no Oops Bot server. We do not operate a backend, and nothing you do in the game is uploaded to us.</li>
+        <li>There is no Oops Bot server. We do not operate a backend, and nothing you do in the game is uploaded to us.
+        From version 2.2.0 the app downloads one public file (see "Update check"); it sends nothing about you with that.</li>
         <li>We cannot see your score, your settings or your collection. Nobody can retrieve them from us, because we never receive them.</li>
-        <li>The game works fully offline. Only the banner ad needs a connection.</li>
+        <li>The game works offline. Only the ads and, from version 2.2.0, the update check need a connection.</li>
     </ul>
     <p>Because this data lives only on your device, <strong>deleting the app deletes it</strong>.
     It is not backed up to us and cannot be restored by us. If your device backs itself up
     (to iCloud on an iPhone, or with Android's backup to your Google account), Oops Bot's data may
     be included in that backup, which is governed by Apple's or Google's privacy policy, not this one.</p>
+
+    <h2>Update check (from version 2.2.0)</h2>
+    <p>So that we can tell you about a newer version, or ask for one when an old version can no longer be supported, the phone app
+    downloads one small public file from our pages on <strong>GitHub Pages</strong>. It does this when the app starts and when you come
+    back to it (at most about once an hour), before your ad choices and whatever they are.</p>
+    <ul>
+        <li>The file is the same for everyone. The app adds no identifier, no account and nothing about you or your
+        games with the request, and we receive nothing from it.</li>
+        <li>As with any web request, <strong>GitHub</strong> receives the usual technical data, such as your IP address and the time,
+        and may keep it in its logs under
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li>
+        <li>Without a connection nothing happens and the game plays as usual. If the file has said that your version must be updated, the
+        app keeps asking until it is updated or the file says otherwise.</li>
+    </ul>
+    <p>The Apple Watch app makes no network request.</p>
 
     <h2>Information the app does not collect</h2>
     <p>The app does not collect, transmit or have access to:</p>
@@ -196,7 +215,7 @@
         (ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION and ACCESS_ADSERVICES_TOPICS), and it has no storage, overlay,
         location, camera, microphone, contacts or notification permission.</li>
         <li><strong>The permissions it has</strong> are install-time permissions that never show a
-        prompt: internet and network state (for the banner), the advertising ID, vibration (for the haptics), two that Google's and Android's own libraries need to run in the background briefly (wake lock and a foreground service), and, from version 2.0.0, Google Play's billing permission, which a library in the app adds. This version sells nothing, so it is not used.</li>
+        prompt: internet and network state (for the banner and the update check), the advertising ID, vibration (for the haptics), two that Google's and Android's own libraries need to run in the background briefly (wake lock and a foreground service), and, from version 2.0.0, Google Play's billing permission, which a library in the app adds. This version sells nothing, so it is not used.</li>
         <li><strong>Backups.</strong> Android may include Oops Bot's score, settings and collection in your
         phone's own backup to your Google account, and restore them when you set up a new phone. That
         backup is governed by Google's privacy policy, not this one. We never receive it.</li>
