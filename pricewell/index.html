@@ -23,7 +23,7 @@
 </head>
 <body>
     <h1>Pricewell - Privacy Policy</h1>
-    <p><strong>Last updated:</strong> December 22, 2026</p>
+    <p><strong>Last updated:</strong> December 24, 2026</p>
 
     <p class="lead">Pricewell is a price book: you save the prices you see on shop shelf tags, and later see what you paid before.
     <strong>Your saved prices and photos stay on your phone; our server never keeps them.</strong>
@@ -159,12 +159,13 @@
     <p>Pricewell can remember where you saw a price, so that the next time you scan in the same
     shop it can fill in the store's name for you to confirm.</p>
     <ul>
-        <li><strong>You choose.</strong> The app asks once, the first time you scan, with a one-line reason, and then the phone asks you
-        itself. It asks only while you are using the app, never in the background. If you say no, the app works as before and never asks
+        <li><strong>You choose.</strong> From version 1.6.0 on, the phone itself asks at your third photographed or spoken price, or when you tap
+        “Turn on” by the Store field. Earlier versions ask the first time you scan, after a one-line reason. The app asks only while you are using the app, never in the background. If you say no, the app works as before and never asks
         again. You can turn Location on or off at any time with the switch in Settings.</li>
         <li><strong>What is kept.</strong> With each saved price: the coordinates, how accurate they were, the time of the reading and, when the phone could look it up,
-        the address and the name of the place. They are kept <strong>only on your phone</strong>, inside the saved price, and
-        Pricewell itself never sends them to our server or to the AI company. They are removed when you delete the price or use Delete my data.
+        the address and the name of the place. They are kept <strong>on your phone</strong>, inside the saved price, and
+        Pricewell itself never sends them to our server or to the AI company. Like the rest of a saved price, they can be part of your phone's own backup
+        (to iCloud or a computer on an iPhone, to your Google account on Android) and come back with it on a new phone. We never receive that backup. They are removed when you delete the price or use Delete my data.
         The switch itself (on or off) stays when you use Delete my data.</li>
         <li><strong>The address lookup.</strong> To turn the coordinates into an address, the app uses the phone's own map service (Apple's on an iPhone, Google's
         on Android), which receives the coordinates for that lookup under its own privacy policy. If it can't be reached, the app keeps the coordinates only.</li>
@@ -179,7 +180,7 @@
         it does not suggest a store from it.</li>
         <!-- DRAFT for the owner's review (cheaper-before). Version-qualified. -->
         <li><strong>The currency.</strong> The country of the place also helps choose a price's currency when the tag shows only "$" or no
-        sign. The country is worked out on your phone from the place that is already kept there, and it never leaves your phone.</li>
+        sign. The country is worked out on your phone from the place that is already kept there, and it is never sent to us or to the AI company.</li>
         <li><strong>Later.</strong> If a future version syncs your prices between devices, the place will travel with them, and this page will say so first.</li>
     </ul>
 
@@ -285,7 +286,8 @@
     <!-- DRAFT for the owner's review (server-hardening). Version-qualified. The keychain, Apple's check and the cost record are all live only after the
          server step L11 and the App Privacy review (H8): do not deploy this section before them. -->
     <p>On an iPhone the app keeps your sign-in in the iPhone's keychain, set to stay on this iPhone only. The keychain entry does not travel to another
-    phone, even a new iPhone restored from a backup: there you sign in again. Delete my data removes it.</p>
+    phone, even a new iPhone restored from a backup: there you sign in again. If the keychain cannot be used, the app keeps your sign-in in its own
+    storage on the iPhone and asks the iPhone to leave it out of backups. Delete my data removes it.</p>
     <p>To keep the free scans for real iPhones, the app asks Apple to confirm that a request comes from this app on a genuine
     iPhone (Apple's App Attest check). For that, the app creates a key on your iPhone once; Apple vouches for it, and our server stores that key's public part, a counter
     that goes up with each scan, and the time of the last check, tied to your account. They hold no photo, no price and nothing about you, and Delete my data
@@ -357,7 +359,7 @@
     <ul>
         <li>your phone number or postal address; your email address, and with Google your name and picture link, are kept
         as part of your account if Apple or Google shares them (see "Your account" above), and we never ask you to type them</li>
-        <li>your location, on our servers. The place you allow is kept on your phone only (see "Location and stores" above). (Google may estimate a
+        <li>your location, on our servers. The place you allow is kept on your phone, and in your phone's own backup if you make one (see "Location and stores" above). (Google may estimate a
         coarse location from your IP address to serve an ad; see Advertising below.)</li>
         <li>your contacts or health data, or your photo library. On an iPhone or an Android phone, the app listens through the microphone only while you say a price, and you see what was heard before anything is sent (see "Saying a price (iPhone)" and "Saying a price (Android)" below); it never listens at any other time. The app can open your camera to photograph a price tag (see "Tag photos and AI" below); it never reads your photo library: when you choose a photo, the system's own picker hands the app only the photo you pick.</li>
         <li>usage analytics or crash reports of our own. The app contains no analytics, telemetry
@@ -365,7 +367,7 @@
         and "Purchases" for RevenueCat).</li>
     </ul>
     <p>The permissions the app asks for are, on an iPhone, Apple's tracking permission (see Tracking below) and, on both phones, camera access (the first time you open the camera screen,
-    only to photograph a price tag). It also asks for location access while you use the app (once, to remember the store; see "Location and stores"). On an iPhone, it asks for microphone and speech recognition access the first time you say a price, and never earlier (see "Saying a price (iPhone)"); on Android it asks for microphone access the first time you start listening, and never earlier (see "Saying a price (Android)"). It never asks for contacts, photo-library or notification access, or for location in the background. The app also uses short vibrations (haptics) and sounds, which need no permission.</p>
+    only to photograph a price tag). It also asks for location access while you use the app (to remember the store: from version 1.6.0 on at your third photographed or spoken price, or when you tap “Turn on” by the Store field. Earlier versions ask the first time you scan; see "Location and stores"). On an iPhone, it asks for microphone and speech recognition access the first time you say a price, and never earlier (see "Saying a price (iPhone)"); on Android it asks for microphone access the first time you start listening, and never earlier (see "Saying a price (Android)"). It never asks for contacts, photo-library or notification access, or for location in the background. The app also uses short vibrations (haptics) and sounds, which need no permission.</p>
 
     <h2>If you email us</h2>
     <p>If you email us for support or to report an ad, we receive your email address and what you
@@ -396,7 +398,7 @@
         <li>a device ID: the device's advertising identifier (IDFA, only if you allow tracking) or another
         identifier limited to the app or developer</li>
         <li>advertising data, such as the ads you have seen</li>
-        <li>coarse location, derived from your IP address (the app's own location stays on your phone; see Location and stores)</li>
+        <li>coarse location, derived from your IP address (not from the app's own location, which it never shares for ads; see Location and stores)</li>
         <li>product interactions, such as app launch taps, and interaction information, such as video views</li>
     </ul>
     <p>This is collected by Google, not by us. We never see it and never receive it: AdMob gives us only
@@ -452,7 +454,7 @@
         <li><strong>Permissions.</strong> The app has install-time permissions that never show a prompt:
         internet and network state (for signing in, the banner and reading a tag photo with AI), Google Play's billing permission (so you can buy through Google Play), vibration (for haptics), the ones Google's
         and Android's own libraries need to run briefly in the background (wake lock and a foreground
-        service), and the two biometric permissions that one of the libraries adds (the app never asks for your fingerprint or face). It also has the camera permission, which asks you the first time you open the camera screen (for photographing price tags). It also has the foreground location permission, which asks you once while you use the app (for remembering the store). It has no
+        service), and the two biometric permissions that one of the libraries adds (the app never asks for your fingerprint or face). It also has the camera permission, which asks you the first time you open the camera screen (for photographing price tags). It also has the foreground location permission, used only while you use the app (for remembering the store): from version 1.6.0 on, Android asks at your third photographed or spoken price, or when you tap “Turn on” by the Store field. Earlier versions ask the first time you scan. It has no
         background location, storage, overlay, contacts or notification permission. It has the microphone permission, which asks you the first time you start listening to say a price (see "Saying a price (Android)" above); it never listens at any other time.</li>
         <li><strong>Backups.</strong> Android may include the app's data in your phone's own backup to your
         Google account, and restore it when you set up a new phone. Your sign-in is not part of it: it is kept in Android's secure storage, set to stay out of that backup (see "Security checks and cost records" above).
