@@ -8,6 +8,10 @@
     "ca.binaryforce.sumbook": {
       "android": { "recommendedBuild": 0, "requiredBuild": 0 },
       "ios": { "recommendedBuild": 0, "requiredBuild": 0 }
+    },
+    "ca.binaryforce.hourly": {
+      "android": { "recommendedBuild": 0, "requiredBuild": 0 },
+      "ios": { "recommendedBuild": 0, "requiredBuild": 0 }
     }
   }
 }
