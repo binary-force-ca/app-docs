@@ -16,17 +16,18 @@
 </head>
 <body>
     <h1>Oops Bot - Privacy Policy</h1>
-    <p><strong>Last updated:</strong> December 24, 2026</p>
+    <p><strong>Last updated:</strong> December 25, 2026</p>
 
     <p class="lead">Oops Bot: Tic Tac Toe is a game of tic-tac-toe against Oops, a small cartoon robot.
-    <strong>The app itself collects nothing about you and sends nothing to us.</strong>
-    It has no account, we run no server for it, and the game works offline. Google serves the one banner ad at the bottom of the
-    screen. From version 2.2.0 the phone app also reads one small public file from our pages on GitHub, to learn whether it should
+    <strong>The app has no account, we run no server for it, and your game never leaves your device.</strong>
+    The game works offline. Google serves the one banner ad at the bottom of the
+    screen. From version 2.3.0 the Android app also offers optional purchases through Google Play, checked with RevenueCat (see
+    "Purchases"). From version 2.2.0 the phone app also reads one small public file from our pages on GitHub, to learn whether it should
     ask you to update (see "Update check"). In Android version 1.0.0 every ad request is tagged as child-directed, rated G and non-personalized, and the app does not
     track you. From version 1.2.0, if you allow it, the ad can match your interests; if you don't, or where the law
     asks first, it doesn't. The game is the same either way. The Apple Watch app has no ads and no tracking.</p>
-    <p>This page covers every version. Where something changed in 1.2.0, 2.0.0, 2.1.0 or 2.2.0, the section says which version it describes.
-    Your version is shown at the end of the app's Settings, under About.</p>
+    <p>This page covers every version. Where something changed in 1.2.0, 2.0.0, 2.1.0, 2.2.0 or 2.3.0, the section says which version it describes.
+    Your version is shown in the app's Settings, under About.</p>
 
     <h2>Information the app stores</h2>
     <p>Oops Bot keeps a few small records, <strong>only on your own device</strong>:</p>
@@ -41,6 +42,11 @@
         <li>from version 2.1.0 on phones: up to four moves of Oops's that lost to you, so that the Sharp and Genius levels
         don't play them again, and, with your score, how many games you have won on Genius. <strong>Reset statistics</strong>
         in the app clears both.</li>
+        <li>from version 2.3.0 on phones: what the medals count (for example wins on each level, winning lines, blocks, games with a
+        friend, and the calendar dates of up to 30 days you played on) and which rare parts you have found. <strong>Reset
+        statistics</strong> erases it, and from this version your collection of parts too.</li>
+        <li>from version 2.3.0 on Android: a yes-or-no note that "Remove ads" was bought, so that a paid app shows no ad even
+        before Google Play answers.</li>
         <li>from version 2.2.0 on phones: the last answer of the update check (two app version numbers and when it was asked), and, if
         you chose "Later", for which version and when.</li>
     </ul>
@@ -48,9 +54,11 @@
     <ul>
         <li>There is no account, no sign-up and no login.</li>
         <li>There is no Oops Bot server. We do not operate a backend, and nothing you do in the game is uploaded to us.
-        From version 2.2.0 the app downloads one public file (see "Update check"); it sends nothing about you with that.</li>
+        From version 2.2.0 the app downloads one public file (see "Update check"); it sends nothing about you with that. From
+        version 2.3.0 the Android app also talks to RevenueCat about purchases (see "Purchases"); your game is no part of that.</li>
         <li>We cannot see your score, your settings or your collection. Nobody can retrieve them from us, because we never receive them.</li>
-        <li>The game works offline. Only the ads and, from version 2.2.0, the update check need a connection.</li>
+        <li>The game works offline. Only the ads, the purchases (Android, from version 2.3.0) and, from version 2.2.0, the update check
+        need a connection.</li>
     </ul>
     <p>Because this data lives only on your device, <strong>deleting the app deletes it</strong>.
     It is not backed up to us and cannot be restored by us. If your device backs itself up
@@ -85,9 +93,34 @@
     <p>The app never asks you for a permission: no location, camera, microphone, contacts, photos or notifications.
     Android version 1.0.0 never asks about tracking either; from 1.2.0 the iPhone app asks Apple's tracking question once,
     after you have played a bit (see Tracking below). Vibration uses your phone's built-in haptics, which need no prompt
-    (on Android it is an install-time permission; see Android below). There is no chat, no sharing,
-    no in-app purchase. Android version 1.0.0 has no sound. From 1.2.0 the game's sound effects are files inside the app:
+    (on Android it is an install-time permission; see Android below). There is no chat and no sharing.
+    Android version 1.0.0 has no sound. From 1.2.0 the game's sound effects are files inside the app:
     it plays them through your speaker or headphones, and it never records or listens.</p>
+
+    <h2>Purchases (Android, from version 2.3.0)</h2>
+    <p>The game is free. The Android app offers two optional kinds of one-time purchase, neither a subscription:</p>
+    <ul>
+        <li><strong>Remove ads</strong>: the banner and the optional video are gone for good. It can be restored on a new phone with
+        the same Google account (Settings, Ads, Restore purchase).</li>
+        <li><strong>Buy the developer a coffee</strong>, in three sizes: a thank-you that unlocks nothing and does not remove ads.</li>
+    </ul>
+    <p><strong>Google Play</strong> takes the payment under
+    <a href="https://policies.google.com/privacy">Google's privacy policy</a>. We never see your card or bank details.</p>
+    <p>To check purchases the app uses <strong>RevenueCat</strong> (RevenueCat, Inc.), which works for us as a service provider.
+    RevenueCat's software starts each time you open the app, whether or not you have ever bought anything, and it is used like this:</p>
+    <ul>
+        <li>It creates a random, anonymous ID for your installation. The app gives it no name, email address or account, and tells it
+        not to collect the advertising ID.</li>
+        <li>It receives, with that ID, your purchases of this app from Google Play (which product, when, the price and currency and
+        Google Play's order or purchase token) and the usual technical data of a request, such as your IP address, the app version,
+        the Android version, the phone model and the language or country.</li>
+        <li>Nothing about your games, your score, your medals or your settings is sent.</li>
+        <li>We can see purchases listed under those anonymous IDs, to count sales and to help when a purchase goes wrong. It is not
+        used for advertising and not sold.</li>
+    </ul>
+    <p>RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>. To have the record of a
+    purchase deleted at RevenueCat, email us with the order number from Google Play's receipt. Google keeps its own records.</p>
+    <p>The iPhone app and the Apple Watch app have no purchases and do not contact RevenueCat.</p>
 
     <h2>If you email us</h2>
     <p>The About section of the app's Settings has a <strong>Report an ad</strong> row. It opens your
@@ -215,7 +248,7 @@
         (ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION and ACCESS_ADSERVICES_TOPICS), and it has no storage, overlay,
         location, camera, microphone, contacts or notification permission.</li>
         <li><strong>The permissions it has</strong> are install-time permissions that never show a
-        prompt: internet and network state (for the banner and the update check), the advertising ID, vibration (for the haptics), two that Google's and Android's own libraries need to run in the background briefly (wake lock and a foreground service), and, from version 2.0.0, Google Play's billing permission, which a library in the app adds. This version sells nothing, so it is not used.</li>
+        prompt: internet and network state (for the banner and the update check), the advertising ID, vibration (for the haptics), two that Google's and Android's own libraries need to run in the background briefly (wake lock and a foreground service), and, from version 2.0.0, Google Play's billing permission, which a library in the app adds. It is used from version 2.3.0, for the purchases above.</li>
         <li><strong>Backups.</strong> Android may include Oops Bot's score, settings and collection in your
         phone's own backup to your Google account, and restore them when you set up a new phone. That
         backup is governed by Google's privacy policy, not this one. We never receive it.</li>
@@ -235,13 +268,16 @@
 
     <h2>Your rights</h2>
     <ul>
-        <li><strong>Access</strong> - your score, your settings and, from version 2.0.0, your collection of parts are visible in the app.</li>
+        <li><strong>Access</strong> - your score, your settings, from version 2.0.0 your collection of parts and from version 2.3.0 your
+        medals' progress are visible in the app.</li>
         <li><strong>Deletion</strong> - delete the app to remove its data from your device (a device backup may keep a copy).
         From version 2.0.0, <strong>Reset statistics</strong> on the Statistics screen also sets your score and streaks back to zero
-        without deleting the app. It keeps your collection and your settings.</li>
+        without deleting the app. Before version 2.3.0 it keeps your collection and your settings. From version 2.3.0 it also erases
+        your medals and your whole collection of parts, and keeps your settings and anything you have bought.</li>
         <li><strong>Emails</strong> - if you have emailed us, ask and we will delete your messages.</li>
+        <li><strong>Purchases</strong> - see "Purchases" above.</li>
     </ul>
-    <p>Apart from emails you choose to send, there is nothing for us to hold or delete. For data held
+    <p>Apart from emails you choose to send and the record of a purchase, there is nothing for us to hold or delete. For data held
     by Google, use Google's own controls, described in its policies linked above.</p>
 
     <h2>Changes to this policy</h2>
