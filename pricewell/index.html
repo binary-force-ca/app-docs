@@ -23,7 +23,7 @@
 </head>
 <body>
     <h1>Pricewell - Privacy Policy</h1>
-    <p><strong>Last updated:</strong> December 24, 2026</p>
+    <p><strong>Last updated:</strong> December 25, 2026</p>
 
     <p class="lead">Pricewell is a price book: you save the prices you see on shop shelf tags, and later see what you paid before.
     <strong>Your saved prices and photos stay on your phone; our server never keeps them.</strong>
@@ -248,7 +248,7 @@
     <p>You can buy "Remove ads" (once) or a Pro subscription (monthly or yearly) in Pricewell. On an iPhone, Apple takes the
     payment and keeps your payment details: we never see your card or your Apple ID. On Android, Google Play takes the payment and keeps your payment details:
     we never see your card or your Google Play payment details. Pro gives you more AI scans each month and removes the ads; "Remove ads" only removes the ads.
-    A subscription is managed in the store where you bought it, and Restore finds the purchases of your Apple ID or of your Google account.</p>
+    A subscription is managed in the store where you bought it, and Restore finds your subscription and Remove ads bought with your Apple ID or your Google account.</p>
     <ul>
         <li><strong>RevenueCat.</strong> To know what you bought, the app uses RevenueCat, a payment service. RevenueCat receives your purchase information from Apple or Google Play (what you
         bought, when, and when it ends) and, as with any online service, your IP address. This starts when you sign in, before any purchase: our server makes
@@ -260,6 +260,9 @@
         purchase ID. Our server asks RevenueCat about your purchases itself, so that nobody can claim Pro by changing the app. This is removed when you use Delete my data. The
         cost record of each tag reading (see below) also notes whether the reading was on the Pro plan; it holds no ID.</li>
         <li><strong>Ads.</strong> With "Remove ads" or Pro, the app shows no ad, and from the next time it starts it does not start Google's ad code at all.</li>
+        <li><strong>Buying the developer a coffee.</strong> From version 1.7.0 on, on Android, you can also buy the developer a coffee: an optional one-time purchase in three sizes that unlocks
+        nothing and removes no ads. Google Play takes the payment; we never see your card or your Google Play payment details. RevenueCat receives the purchase (which size and when) under the
+        same random purchase ID as above, and Delete my data removes it at RevenueCat with the rest. A coffee is used up when you buy it, so it cannot be restored. Google Play keeps its own record.</li>
         <li><strong>Deleting your data.</strong> Delete my data also deletes your customer at RevenueCat. It does <strong>not</strong> cancel a subscription: your subscription stays with
         Apple and keeps renewing until you cancel it in your Apple ID's subscriptions. A subscription bought on Android stays with Google Play and keeps renewing until
         you cancel it in Google Play's subscriptions. Deleting your data doesn't cancel your Pro subscription. Cancel it where you bought it, in your Apple ID's or Google Play's
@@ -436,7 +439,7 @@
          __tests__/app/privacyTies.test.ts and listed with file:line in .workflow/features/android-store-prep/04-impl-notes.md. -->
     <h2>Android</h2>
     <p>From the first Android version on Google Play, Pricewell works the same way on an Android phone as on an iPhone: the same account, the same data kept on your phone and the same
-    one banner ad. "Remove ads" and Pro are bought through Google Play (see "Purchases" above). Saying a price works on an Android phone that has Google's speech service (see "Saying a price (Android)" above). From version 1.1.0 on, video ads for extra scans work on an Android phone too (see "Advertising" above). The Apple Watch app is on iPhone only.
+    one banner ad. "Remove ads" and Pro are bought through Google Play (see "Purchases" above). From version 1.7.0 on, the optional coffee is also bought through Google Play. Saying a price works on an Android phone that has Google's speech service (see "Saying a price (Android)" above). From version 1.1.0 on, video ads for extra scans work on an Android phone too (see "Advertising" above). The Apple Watch app is on iPhone only.
     The points below describe that version.</p>
     <ul>
         <li><strong>Signing in.</strong> On Android you sign in with Google only (see "Your account" above); Sign in with Apple is on iPhone only. There is no email or phone sign-up.</li>
