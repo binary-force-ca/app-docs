@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="source-sha256" content="456143a1b35b8816857eef851efe91230d68cc65801ce507ae2a60af3d43292c">
+    <meta name="source-sha256" content="3a4881c25df32da05731f432aa717b03e363e685dae8b8176ec44c7d5db10ea9">
     <title>Sumbook - 隐私政策</title>
     <!-- alternates -->
     <link rel="alternate" hreflang="en" href="https://binary-force-ca.github.io/app-docs/sumbook/">
@@ -50,9 +50,9 @@
     </nav>
     <!-- /langs -->
     <h1>Sumbook - 隐私政策</h1>
-    <p><strong>最后更新：</strong> <time datetime="2026-12-07">2026年12月7日</time></p>
+    <p><strong>最后更新：</strong> <time datetime="2026-12-23">2026年12月23日</time></p>
 
-    <p class="lead">Sumbook 是一款完全离线运行、无需账户的杀手数独游戏。<strong>您的题目、进度和设置都保存在您的设备上，应用不会把其中任何内容发送给我们。</strong>应用内置了两项第三方服务：Google，负责在免费版中投放广告；以及 RevenueCat，负责记录和核验您通过 Apple 或 Google 完成的可选 Sumbook Pro 购买（月度、年度或终身）。我们不运营任何自己的服务器，也从不从这两者处接收数据。</p>
+    <p class="lead">Sumbook 是一款完全离线运行、无需账户的杀手数独游戏。<strong>您的题目、进度和设置都保存在您的设备上，应用不会把其中任何内容发送给我们。</strong>应用内置了两项第三方服务：Google，负责在免费版中投放广告；以及 RevenueCat，负责记录和核验您通过 Apple 或 Google 完成的可选 Sumbook Pro 购买（月度、年度或终身）。我们不运营任何自己的服务器，也从不从这两者处接收数据。应用还会读取我们网站上的一个小型公开文件，以查看是否需要更新（参见“更新检查”）。</p>
 
     <h2>应用存储的信息</h2>
     <p>您正在进行的题目、解题历史、连续天数、统计数据、设置和提示额度，<strong>只保存在您自己的设备上</strong>。</p>
@@ -60,7 +60,7 @@
         <li>没有账户，无需注册，也无需登录。</li>
         <li>没有 Sumbook 服务器。我们不运营后端，您的游戏数据也绝不会上传给我们。</li>
         <li>我们看不到您的游戏数据。任何人都无法从我们这里取回这些数据，因为我们从未收到过它们。</li>
-        <li>游戏可完全离线运行（只有在您使用广告和购买功能时才需要网络连接）。</li>
+        <li>游戏可完全离线运行（广告、购买和更新检查会使用网络连接；必需更新必须安装后才能继续游戏）。</li>
     </ul>
     <p>由于您的游戏数据只保存在您的设备上，<strong>删除应用就会删除这些数据</strong>。如果您的设备会自动备份（例如备份到 iCloud 或 Google），Sumbook 的数据可能包含在该备份中，该备份受 Apple 或 Google 的政策约束，而不受本政策约束。</p>
 
@@ -106,13 +106,16 @@
     <ul>
         <li><strong>Google 广告 SDK 在 Android 上收集的内容。</strong>根据 Google 对其 Android Mobile Ads SDK 的数据披露，该 SDK 为了广告、分析和防欺诈而收集并共享：您设备的 IP 地址（可能用于估算其大致位置）；产品互动信息，例如应用启动和点按；诊断信息，例如应用启动时间、卡死率和能耗；以及设备标识符。Google 表示所有这些数据在传输过程中均已加密。这些信息由 Google 收集，而不是由我们收集。</li>
         <li><strong>广告 ID。</strong>应用拥有 Android 的广告 ID 权限（<code>com.google.android.gms.permission.AD_ID</code>），以便 Google 展示与您的兴趣相符的广告。在 Android 上，应用内没有关于它的询问：您可以在 Android 设置的“隐私”下的“广告”中重置该 ID 或选择退出广告个性化。在欧洲经济区、英国和瑞士，首先由 Google 的同意表单决定。</li>
-        <li><strong>应用拥有的权限</strong>均为安装时权限，从不会弹出提示：互联网和网络状态（用于广告和购买）、广告 ID、Google Play 结算（用于 Sumbook Pro）、振动（用于触感反馈，可在“设置”中关闭）、音频设置（以便游戏音效能与其他音频正常同时播放；音效可在“设置”中关闭）、Google 广告 SDK 为 Android 的 Privacy Sandbox 声明的 Android 广告服务权限（广告 ID、广告归因和广告主题；您可以在 Android 设置的“隐私”下的“广告”中控制它们），以及 Google 自己的库在后台完成简短任务所需的权限。</li>
+        <li><strong>应用拥有的权限</strong>均为安装时权限，从不会弹出提示：互联网和网络状态（用于广告、购买和更新检查）、广告 ID、Google Play 结算（用于 Sumbook Pro）、振动（用于触感反馈，可在“设置”中关闭）、音频设置（以便游戏音效能与其他音频正常同时播放；音效可在“设置”中关闭）、Google 广告 SDK 为 Android 的 Privacy Sandbox 声明的 Android 广告服务权限（广告 ID、广告归因和广告主题；您可以在 Android 设置的“隐私”下的“广告”中控制它们），以及 Google 自己的库在后台完成简短任务所需的权限。</li>
         <li><strong>应用没有的权限。</strong>应用不请求任何运行时权限，也没有相机、麦克风、位置、通讯录、照片、存储或通知权限。</li>
         <li><strong>备份。</strong>Android 可能会把 Sumbook 的进度和设置纳入您手机自己的备份（备份到您的 Google 账户），并在您设置新手机时恢复它们。该备份受 Google 隐私政策约束，而不受本政策约束。我们从不接收它。</li>
         <li><strong>购买。</strong>Sumbook Pro 通过 Google Play 购买。RevenueCat 会记录该购买并告知应用您是否拥有它，详见“购买”一节。它所使用的匿名应用用户 ID 保存在 <strong>Google Block Store</strong> 中，后者会将其（加密后）备份到您的 Google 账户，这样在重新安装后，或在使用同一 Google 账户的新手机上，应用就能识别您的购买，Pro 无需您做任何操作即可恢复。该备份由 Google 按其自己的政策保管。我们从不接收它。</li>
     </ul>
     <p>Google 对其 Android Mobile Ads SDK 的数据披露：
     <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">developers.google.com/admob/android/privacy/play-data-disclosure</a></p>
+
+    <h2>更新检查</h2>
+    <p>当您打开 Sumbook 或返回该应用时，它可能会从我们的网站（由 GitHub Pages 托管）下载一个小型公开文件，以获知是否建议安装较新版本。该请求不会发送任何有关您或您的游戏的信息。与任何网络请求一样，GitHub 会接收您的 IP 地址和该请求的基本技术信息，并依据<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 的隐私声明</a>处理这些信息。我们不会接收这些信息。没有网络连接时，游戏照常运行；已被告知某项更新为必需更新的设备会持续显示更新界面，直至该设备完成更新，或新的检查给出不同结果。</p>
 
     <h2>评分</h2>
     <p>偶尔，在您玩过几道题并玩得愉快之后，应用可能会请求操作系统显示其标准的评分提示。它是否出现，以及您输入的内容，均由 Apple 或 Google 处理。</p>
