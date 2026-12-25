@@ -19,7 +19,7 @@
     <h1>DipStreak - Support</h1>
 
     <p class="lead">Need help, found a bug, or want to suggest something?
-    Email <a href="mailto:julia.gatina.ca@gmail.com">julia.gatina.ca@gmail.com</a>.
+    Email <a href="mailto:binary.force.ca@gmail.com">binary.force.ca@gmail.com</a>.
     I read every message and usually reply within a few days.</p>
 
     <p>When reporting a problem, it helps to include your device model, your iOS version,
@@ -34,36 +34,65 @@
     water temperature and an optional note and heart-rate reading.</p>
 
     <h3>How do I change my target time or water temperature?</h3>
-    <p>Tap the settings row on the home screen before starting. The water temperature you
-    save with a plunge is remembered and offered as the default for your next one.</p>
+    <p>Tap the <strong>Next plunge settings</strong> card on the home screen, or open the <strong>Settings</strong> tab
+    and choose "Water temperature" or "Target time". The target can be up to
+    60 minutes. The water temperature you save with a newer plunge is remembered and offered as the default for your
+    next one.</p>
+
+    <h3>Where are light mode and the sounds?</h3>
+    <p>In the <strong>Settings</strong> tab. <strong>Appearance</strong> offers System, Dark
+    and Light. <strong>Sounds</strong> has a master switch, a start sound, a finish sound (it plays at your target
+    time and when you tap Finish plunge), a "1 minute left" chime and 5-4-3-2-1 countdown beeps. Sounds play only
+    while DipStreak is open. On iPhone the silent switch mutes them unless you turn on "Play in silent mode".
+    <strong>Haptics</strong> turns the app's vibration feedback off.</p>
+
+    <h3>Can I export my plunges or delete everything?</h3>
+    <p>Yes, both are in <strong>Settings &rarr; Data</strong>. "Export plunges (CSV)" opens the share sheet with a
+    spreadsheet file (one row per plunge, newest last). Excel reads a duration like <code>4:30</code> as a time of day
+    and some regions expect a semicolon instead of a comma, so use the "Duration (seconds)" column when you calculate.
+    A note that starts with <code>=</code>, <code>+</code>, <code>-</code> or <code>@</code> gets a leading apostrophe
+    in the file so a spreadsheet never runs it as a formula; some spreadsheets show that apostrophe.
+    "Delete all data" removes every plunge after one confirmation and keeps your settings; it cannot be undone, so
+    export first if you want a copy.</p>
+
+    <h3>How do I share a plunge?</h3>
+    <p>Open a plunge (or the Save plunge screen after you finish) and tap the share icon at the top right. You get an
+    image card with the duration, water temperature, date and streak, which you can send with the share sheet. Notes
+    and heart rate are not on the card.</p>
 
     <h3>I forgot to time a plunge. Can I add it afterwards?</h3>
-    <p>Yes. Use the + button on the History tab to log a past plunge for any date, and edit
-    or delete any entry you have already saved.</p>
+    <p>Yes. Tap "Log a past plunge" on the home screen, or the + button at the top right of the chart on the History
+    tab, to log a plunge for any date. You can edit or delete any entry you have already saved.</p>
 
     <h3>I closed the app mid-plunge. Did I lose it?</h3>
     <p>No. A running plunge is restored when you reopen the app, including the time that
     passed while it was closed. The home screen will offer to resume it.</p>
 
     <h3>I left the timer running for hours by accident.</h3>
-    <p>Sessions are capped at 60 minutes - anything past that is treated as a forgotten
+    <p>Plunges are capped at 3 hours - anything past that is treated as a forgotten
     timer, and the app will ask you what to do with it rather than record an absurd time.</p>
 
     <h3>How do streaks work?</h3>
-    <p>A streak is consecutive calendar days with at least one plunge. The Stats tab shows
-    your current and longest streaks, weekly minutes, records and average temperature.</p>
+    <p>A streak counts consecutive calendar days with at least one plunge. If you prefer weeks, choose
+    <strong>Weeks</strong> under <strong>Streak</strong> in Settings and set the days per week: a week (Monday to
+    Sunday) then counts when you plunged on at least that many different days, and the week you are in does not break
+    the streak before it is over. The home screen shows your current streak.</p>
+    <p>The Stats tab shows charts of plunge duration and water temperature by day, week, month or year, your total
+    number of plunges and time in the water, your records (longest, coldest and best streak) and your average heart
+    rate.</p>
 
     <h3>What is the heart-rate field for?</h3>
     <p>It's optional. If you take your pulse before and after a plunge, enter the values and
-    Stats will show your average recovery. The app doesn't read any sensor - you type the
+    Stats will show your average start and end heart rate. The app doesn't read any sensor - you type the
     numbers yourself.</p>
 
     <h3>Is my data backed up?</h3>
     <div class="warn"><p><strong>Not by us.</strong> Everything you enter is stored only on
     your device. There is no account and no server, which means we cannot see your data -
     and equally cannot recover it for you. <strong>Deleting the app deletes your
-    data.</strong> If your device backs itself up to iCloud, your DipStreak data may be
-    included in that backup.</p></div>
+    data.</strong> If your device backs itself up to iCloud, your DipStreak data is included in
+    that backup (on iPhone), so a restored or new iPhone brings it back. You can also export a CSV copy
+    in Settings.</p></div>
 
     <h3>Can I remove the ads?</h3>
     <p>Not at the moment. DipStreak is free and supported by a single banner ad. On iOS you
@@ -72,12 +101,14 @@
     appear, they are simply less personalised.</p>
 
     <h3>Does it work offline?</h3>
-    <p>Yes, completely. The only thing that needs a connection is loading the ad.</p>
+    <p>Yes. Only loading the ad and checking for updates use a connection. If an update is marked as required,
+    install it to keep using the app.</p>
 
     <h2>Privacy</h2>
     <p>See the <a href="./">privacy policy</a>.</p>
 
     <h2>Contact</h2>
-    <p><a href="mailto:julia.gatina.ca@gmail.com">julia.gatina.ca@gmail.com</a></p>
+    <p>DipStreak is developed by Binary Force Innovations Corporation.</p>
+    <p><a href="mailto:binary.force.ca@gmail.com">binary.force.ca@gmail.com</a></p>
 </body>
 </html>
