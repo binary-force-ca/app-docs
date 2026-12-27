@@ -16,6 +16,10 @@
     "com.binaryforce.dipstreak": {
       "android": { "recommendedBuild": 0, "requiredBuild": 0 },
       "ios": { "recommendedBuild": 0, "requiredBuild": 0 }
+    },
+    "com.binaryforce.todo": {
+      "android": { "recommendedBuild": 0, "requiredBuild": 0 },
+      "ios": { "recommendedBuild": 0, "requiredBuild": 0 }
     }
   }
 }
