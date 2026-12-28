@@ -8,6 +8,7 @@
         body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; max-width: 760px; color: #1a1a1a; }
         h1 { color: #1F6FC5; }
         h2 { color: #1F6FC5; margin-top: 32px; font-size: 1.25em; }
+        h3 { margin-top: 24px; font-size: 1.05em; }
         a { color: #1F6FC5; }
         .lead { background: #EAF4FD; border-left: 4px solid #1F6FC5; padding: 12px 16px; }
         @media (max-width: 600px) { body { margin: 20px; } }
@@ -15,35 +16,49 @@
 </head>
 <body>
     <h1>DipStreak - Privacy Policy</h1>
-    <p><strong>Last updated:</strong> 24 December 2026</p>
+    <p><strong>Last updated:</strong> 27 December 2026</p>
 
     <p class="lead">DipStreak is a tracker for cold showers, plunge tubs and open-water dips.
-    <strong>The app itself collects nothing about you, and nothing you enter is sent anywhere.</strong>
-    Google serves the ads, and the app reads a small public file on our website to see whether an update is
-    needed (see <a href="#update-check">Update check</a>).</p>
+    <strong>Your plunges stay on your device: the app does not collect them or send them anywhere.</strong>
+    A phone backup, if you use one, can include them (see <a href="#backups">Backups</a>).
+    Two third parties are involved: Google, which serves the ads, and RevenueCat, which handles the optional
+    "Buy the developer a coffee" purchase for us. RevenueCat is contacted when you open the coffee screen and, for up
+    to 14 days after a purchase that did not finish, briefly when you open the app (see
+    <a href="#coffee">Buying the developer a coffee</a>). The app also reads a small public file on our website to see
+    whether an update is needed (see <a href="#update-check">Update check</a>).</p>
 
     <h2>Information the app stores</h2>
     <p>Everything you enter into DipStreak - your plunge sessions (date, duration, water
     temperature, heart rate, notes), your settings and any in-progress plunge - is stored
-    <strong>only on your own device</strong>.</p>
+    <strong>on your own device</strong>.</p>
     <ul>
         <li>There is no account, no sign-up and no login.</li>
-        <li>There is no server. We do not operate a backend, and your data is never uploaded to us.</li>
-        <li>We cannot see your data. Nobody can retrieve it from us, because we never receive it.</li>
-        <li>The app works offline; ads and the update check use a connection. If we mark an update as required,
-        you need to install it to keep using the app.</li>
+        <li>We do not operate a server, and your plunges and settings are never uploaded to us.</li>
+        <li>We cannot see your plunges or settings. Nobody can retrieve them from us, because we never receive them.</li>
+        <li>The app works offline; only the ads, buying a coffee and the update check need a connection. If we mark an
+        update as required, you need to install it to keep using the app.</li>
     </ul>
-    <p>Because your data lives only on your device, <strong>deleting the app deletes your data</strong>.
-    It is not backed up to us and cannot be restored by us. If your device backs itself up
-    (for example to iCloud), your DipStreak data may be included in that backup, which is
-    governed by Apple's privacy policy, not this one. On iPhone, DipStreak's data is included in
-    such backups, so a restored or new iPhone brings your plunge history back.</p>
+    <h3 id="backups">Backups</h3>
+    <p>We keep no copy of your data, so we cannot restore it. Deleting the app removes it from your device; without
+    a backup or an export of your own it is then gone. Your phone's system may back the app's data up, under your
+    phone's settings and not ours:</p>
+    <ul>
+        <li><strong>iPhone.</strong> DipStreak's data is included in iCloud and computer backups, so a restored or
+        new iPhone can bring your plunge history back. An iCloud backup is governed by
+        <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
+        <li><strong>Android.</strong> If backup is turned on for your phone, Android may include DipStreak's data in
+        the backup to your Google account, and may restore it when you reinstall the app or set up a new phone. It
+        can also be copied when you transfer to a new phone. Google holds that backup under
+        <a href="https://policies.google.com/privacy">its own privacy policy</a>.</li>
+    </ul>
+    <p>We never receive these backups.</p>
     <p><strong>Export and share.</strong> In Settings you can export your plunges as a CSV file,
-    and from a plunge you can share an image card. Both happen only when you ask: the file or
+    and from a plunge or a medal you can share an image card. Both happen only when you ask: the file or
     image is created on your device and handed to the share sheet you choose, and we never
     receive it. What happens to it afterwards is up to the app you share it with.</p>
     <p><strong>Delete all data.</strong> Settings &rarr; Delete all data removes every saved plunge and any
-    running plunge from your device after one confirmation. Your settings are kept.</p>
+    running plunge from your device after one confirmation. Your settings are kept. A backup or an exported file made
+    earlier still contains them.</p>
     <p><strong>Sounds.</strong> DipStreak plays sounds (start, countdown, finish) while it is open.
     It never records audio and never uses the microphone, even though the app contains the code
     iOS needs to play sounds.</p>
@@ -52,38 +67,84 @@
     <p>The app does not collect, transmit or have access to:</p>
     <ul>
         <li>your name, email address, phone number or postal address</li>
-        <li>your location</li>
+        <li>your precise location</li>
         <li>your contacts, photos, camera, microphone or health records</li>
         <li>usage analytics of our own - the app contains no analytics or telemetry SDK
-        (see Advertising below for what Google's ad SDK collects)</li>
+        (see Advertising below for what Google's ad SDK collects, and
+        <a href="#coffee">Buying the developer a coffee</a> for what RevenueCat records)</li>
     </ul>
+    <p>On Android, the app does not ask for location, camera, microphone, contacts or storage permission.</p>
     <p>Heart-rate values in DipStreak are numbers you type in yourself. The app does not
-    read them from any sensor or from Apple Health, and they never leave your device.</p>
+    read them from any sensor, Apple Health or Health Connect, and never sends them anywhere. Like the rest of your
+    log, they can be part of a phone backup or of a file you export.</p>
 
     <h2>Advertising</h2>
     <p>DipStreak is free and supported by banner ads served by <strong>Google AdMob</strong>.</p>
     <p>To serve ads, Google's Mobile Ads SDK collects and processes certain information.
     According to Google's own disclosure, this includes:</p>
     <ul>
-        <li>your device's advertising identifier</li>
-        <li>your IP address, used to estimate coarse location and for diagnostics</li>
-        <li>advertising data, and data about how you interact with ads</li>
-        <li>crash logs and performance data from the ads SDK itself</li>
+        <li>device identifiers, such as the advertising identifier and, on Android, the app set ID, and where
+        applicable other identifiers related to accounts on your device</li>
+        <li>your IP address, which may be used to estimate your general location</li>
+        <li>how you interact with the app and its ads, such as app launches and taps</li>
+        <li>diagnostic information about the app and the ads SDK, such as crash logs and performance data</li>
     </ul>
+    <p>Google uses it for advertising, analytics and fraud prevention.</p>
     <p>This is collected by Google, not by us - we never see it and never receive it.</p>
     <p>How Google uses data from apps that use its services:
     <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a><br>
     Google's privacy policy:
     <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
-    <h2>Tracking and your choice (iOS)</h2>
+    <h2 id="choices">Your choices about ads</h2>
+    <h3>Google's consent form (iPhone and Android)</h3>
+    <p>Before it requests any ad, the app asks Google's consent tool (User Messaging Platform) whether a choice is
+    needed from you. This depends on where you are, for example in the European Economic Area, the United Kingdom or
+    Switzerland. If it is needed, Google's consent form is shown, and Google applies your choice when it serves ads.
+    If the tool does not allow ads to be requested, the app shows none. Where the tool offers a way to change your
+    choice, the app lists <strong>Privacy choices</strong> under <strong>Settings &rarr; About</strong>, which opens
+    Google's form again.</p>
+
+    <h3>iPhone: Apple's tracking question</h3>
     <p>On iOS, the app asks for your permission before any tracking that uses your device's
     advertising identifier, using Apple's standard App Tracking Transparency prompt.</p>
-    <p><strong>You can decline.</strong> If you do, you will still see ads and the app works
-    exactly the same - the ads are simply less personalised. You can change your mind at any
+    <p><strong>You can decline.</strong> If you do, you can still see ads and the app works
+    the same - the ads are less personalised. You can change your mind at any
     time in <strong>Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong> on your device.</p>
-    <p>On Android, you can reset or delete your advertising ID under
-    <strong>Settings &rarr; Google &rarr; Ads</strong>.</p>
+
+    <h3>Android: advertising ID</h3>
+    <p>Android has no such question in the app. Ads can be personalised using your advertising ID, subject to your
+    consent choice where one is asked and to your phone's settings. You can reset or delete your advertising ID in
+    your phone's settings, usually under <strong>Google &rarr; Ads</strong> (on some phones
+    <strong>Privacy &rarr; Ads</strong>).</p>
+
+    <h2 id="coffee">Buying the developer a coffee</h2>
+    <p>Buying the developer a coffee is optional and unlocks nothing. The payment is processed entirely by
+    Apple or Google; we never see your payment details, your name or your store account, and neither does
+    RevenueCat.</p>
+    <p><strong>RevenueCat.</strong> To show the prices and record a purchase, the app uses a purchase service
+    from <strong>RevenueCat, Inc.</strong> (United States), acting for us as a service provider. The app starts
+    it only when you open the coffee screen, and, for up to 14 days after a purchase that did not finish (for
+    example one waiting for approval), briefly when you open the app so the store can complete it. You can use
+    every part of DipStreak without ever opening the coffee screen. What RevenueCat receives and keeps:</p>
+    <ul>
+        <li>an anonymous app user ID created for your install (no name, email or store account, no DipStreak
+        account)</li>
+        <li>purchase records from Apple or Google (which size, when, refunds, the store's order identifiers)</li>
+        <li>basic device and app facts that accompany any request (app version, operating system and version,
+        device model, language, region, time zone, store country, IP address)</li>
+        <li>when the app last contacted the service (last seen time)</li>
+    </ul>
+    <p>The app asks RevenueCat's code not to collect your advertising ID or other device advertising
+    identifiers.</p>
+    <p>RevenueCat stores this in the United States. RevenueCat processes it to provide the purchase service to us,
+    including the purchase reports it shows us, and, as its privacy policy describes, may keep aggregated
+    information for its own research and to improve its product. We do not use it for advertising or to track
+    you across other apps. RevenueCat's privacy policy:
+    <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></p>
+    <p><strong>On Android.</strong> If you open the coffee screen, the anonymous app user ID that RevenueCat uses
+    is kept in <strong>Google Block Store</strong>, which backs it up (encrypted) to your Google account. That
+    backup is held by Google under its own policy. We never receive it.</p>
 
     <h2 id="update-check">Update check</h2>
     <p>When you open DipStreak or return to it, it may download a small public file from our website, hosted by
@@ -103,18 +164,23 @@
         <li><strong>Access</strong> - everything is visible in the app.</li>
         <li><strong>Deletion</strong> - edit or delete individual sessions in the app, use
         Settings &rarr; Delete all data to remove every plunge at once, or delete the app to remove all of
-        its data from your device.</li>
+        its data from your device (a phone backup is managed in your phone's or account's backup settings).</li>
         <li><strong>Export</strong> - Settings &rarr; Export plunges (CSV) gives you a copy of everything you
         have saved.</li>
     </ul>
-    <p>There is no request to make to us, because there is nothing for us to hold or delete.</p>
+    <p>There is no request to make to us about your plunges, because we never receive them.</p>
+    <p><strong>Purchase records at RevenueCat.</strong> If you want the records RevenueCat holds for a coffee
+    you bought accessed or deleted, email us with the store <strong>order number</strong> from your Apple or
+    Google receipt; we then ask RevenueCat. Records that Apple, Google or tax law require to be kept stay with
+    them.</p>
 
     <h2>Changes to this policy</h2>
     <p>If this policy changes, the "Last updated" date above will change. Material changes
     will be reflected in an app update.</p>
 
     <h2>Contact</h2>
-    <p>DipStreak is developed by Binary Force Innovations Corporation.</p>
+    <p>DipStreak is developed by Binary Force Innovations Corporation. The rules for using the app are in the
+    <a href="terms.html">terms of service</a>.</p>
     <p>Questions about this policy: <a href="mailto:binary.force.ca@gmail.com">binary.force.ca@gmail.com</a></p>
 </body>
 </html>
