@@ -239,7 +239,8 @@
         give a private relay address instead); with Google, your name and the link to your profile picture; with Apple, a token that Apple gives us at sign-in,
         which we use only to cancel Apple's sign-in when you delete your data (Apple requires this); the number of AI scans you used each month and what they
         cost us (how many readings and the cost); from version 1.8.0 on, how many shop receipts were counted in each month; whether you got the welcome bonus, how many of its scans you used and when it ends; how many extra scans that don't reset (from video ads and gifts) you have left, with a short log of each change to that number; for 35 days the full record of each ad reward; and, on an iPhone, whether your first scan of a month was on an iPhone that another account had already used
-        that month (deleted on the 1st of the second month after). It keeps no photo and no price.</li>
+        that month (deleted on the 1st of the second month after); and the records of the phone check described in "Security checks and cost records" below (on an iPhone,
+        a key's public part, a counter and the time of the last check; on Android, how many checks were asked for that day). It keeps no photo and no price.</li>
         <li><strong>How long.</strong> All of this is kept for as long as your account exists and is removed when you use Delete my data, except three things
         described in "Keeping the free scans fair" below: a one-way code with this month's scan count, a second one-way code if you got the welcome bonus, and what your scans cost, which joins one monthly total of
         all deleted accounts that has no ID.</li>
@@ -350,7 +351,7 @@
     <p>On an Android phone the app keeps your sign-in only in Android's secure storage, set to stay out of Google's backup and out of the transfer to a new phone,
     so on a new or restored phone you sign in again. If that storage cannot be used on your phone, the app keeps your sign-in in memory only until you close the
     app, and you sign in again the next time you open it; it is never written to regular app storage or into a backup. Delete my data removes it.</p>
-    <p>Our server also keeps a cost record of each tag reading: the day, which model read the tag, how long the reading took,
+    <p>Our server also keeps a cost record of each tag reading: the date and time, which model read the tag, how long the reading took,
     how many words the model used, what the reading cost, and how it ended; from version 1.8.0 on, also what kind of photo it was (a price tag, a shop receipt or something else).
     Nothing read from a receipt is in it. This record has no ID, no IP address, no photo and no price in it, so it cannot be linked to
     you, and it is kept without a time limit.</p>
@@ -365,7 +366,7 @@
 
     <h2>Deleting your data</h2>
     <p>In the app, Settings &rarr; "Delete my data" removes, on your phone, your saved prices, their photos and the places where you saw them, your shopping list, your AI tag reading choice and your sign-in, and, on
-    our server, the account you are signed in to (the account ID, email, name and picture link, and the scan history), except what is listed under "What stays". It cannot be undone. If you used both Apple and Google
+    our server, the account you are signed in to (the account ID, email, name and picture link, the records of the phone check, and the scan history), except what is listed under "What stays". It cannot be undone. If you used both Apple and Google
     on this phone, you have two separate accounts: sign in with the other one and delete again. The record of your ad rewards goes with the account.</p>
     <ul>
         <li><strong>Apple and Google.</strong> If you signed in with Apple, Pricewell asks Apple to cancel the sign-in, as Apple requires. If you signed in with
