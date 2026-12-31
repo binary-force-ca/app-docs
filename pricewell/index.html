@@ -23,9 +23,9 @@
 </head>
 <body>
     <h1>Pricewell - Privacy Policy</h1>
-    <p><strong>Last updated:</strong> December 28, 2026</p>
+    <p><strong>Last updated:</strong> December 30, 2026</p>
 
-    <p class="lead">Pricewell is a price book: you save the prices you see on shop shelf tags (and, from version 1.8.0 on Android, the prices on your shop receipts), and later see what you paid before.
+    <p class="lead">Pricewell is a price book: you save the prices you see on shop shelf tags (and, from version 1.8.0 on Android and version 1.9.0 on iPhone, the prices on your shop receipts), and later see what you paid before.
     <strong>Your saved prices and photos stay on your phone; our server never keeps them.</strong>
     You sign in with Apple or Google (there is no email-and-password or phone sign-up), and saving and looking up
     prices works offline once you are signed in. The third parties involved are Google,
@@ -81,11 +81,11 @@
     <!-- DRAFT for the owner's review. Not deployed. The Canada sentences stay true only while the function runs in ca-central-1 (the region gate, G7b). The company, the
          days and the no-training sentence are tied to capture/aiVendor.ts by __tests__/app/privacyTies.test.ts. -->
     <h2>Tag photos and AI</h2>
-    <p>Pricewell can read a price tag for you (and, from version 1.8.0 on Android, a shop receipt: see "Shop receipts" below). This is the only time a
+    <p>Pricewell can read a price tag for you (and, from version 1.8.0 on Android and version 1.9.0 on iPhone, a shop receipt: see "Shop receipts" below). This is the only time a
     photo leaves your phone, and only after you tap "Allow and continue" on the AI consent screen. You can turn it off any time in
     Settings, and you can always type a price by hand instead.</p>
     <ul>
-        <li><strong>What is sent.</strong> One photo of the tag, shrunk (the long side is at most 1,536 pixels; from version 1.8.0 on Android, at most 2,048) and with its location and
+        <li><strong>What is sent.</strong> One photo of the tag, shrunk (the long side is at most 1,536 pixels; from version 1.8.0 on Android and version 1.9.0 on iPhone, at most 2,048) and with its location and
         camera details removed first. Nothing else about you or your phone is in the request, apart from the sign-in of your account that proves the
         request comes from the app (see "Your account" below), the app's language (for example "German"), which is passed to OpenAI only so the AI
         writes its notes about the tag in that language, and, for a photo you have just taken with the camera, today's date, so the AI can tell which day an offer's end such as
@@ -103,22 +103,22 @@
         <li><strong>What stays on your phone.</strong> The price you save, a small thumbnail of the tag (320 pixels) so you can recognise it, and
         the tag photo itself: a shrunk copy of it (at most 1,536 pixels on the
         long side, with its location and camera details removed), so you can open it full screen and zoom in. Up to version 1.7 it is the same copy that
-        was sent for reading; from version 1.8.0 on Android the copy sent for reading can be larger, and the app keeps the smaller one. If you correct a saved price in the app,
+        was sent for reading; from version 1.8.0 on Android and version 1.9.0 on iPhone the copy sent for reading can be larger, and the app keeps the smaller one. If you correct a saved price in the app,
         the corrected values stay on your phone too. All of these are deleted when you delete the price or the app, or when you use Delete my data.</li>
         <li><strong>Codes and notes from a tag (from version 1.9.0).</strong> The AI also copies the shop's article number (SKU) printed on the tag, and
         printed conditions that have no field of their own, such as a limit per customer, into the price's Notes. They stay on your phone with the price,
         and you can change or delete them.</li>
-        <li><strong>Camera.</strong> The app asks for camera access the first time you open the camera screen, only to photograph a price tag (from version 1.8.0 on Android, or a shop receipt).
+        <li><strong>Camera.</strong> The app asks for camera access the first time you open the camera screen, only to photograph a price tag (from version 1.8.0 on Android and version 1.9.0 on iPhone, or a shop receipt).
         The camera screen never uses the microphone. The photo you take is kept on your phone only until you leave the review screen (then deleted),
         apart from the shrunk copy and the thumbnail you save with the price.</li>
         <li><strong>Choose a photo.</strong> The system's photo picker lets you pick a photo of a tag or a receipt. The app sees only that photo and,
         on your phone only, its capture date and, while Location is on in Settings, the location stored in the photo. It never uploads either.</li>
     </ul>
 
-    <!-- receipt-scan F8. Version-qualified. Publish ONLY with the 1.8.0 Android release, after the server deploy (supabase/README.md "Receipt scanning"). Tied to the code and
+    <!-- receipt-scan F8. Version-qualified. Version-qualified for Android 1.8.0 and iPhone 1.9.0. Tied to the code and
          to the app's own texts by __tests__/app/privacyTies.test.ts. -->
-    <h2>Shop receipts (from version 1.8.0, Android)</h2>
-    <p><strong>From version 1.8.0 on Android</strong>, the Scan button also reads a shop receipt: photograph it, or choose a photo of it, and the app saves its
+    <h2>Shop receipts (from version 1.8.0 on Android, 1.9.0 on iPhone)</h2>
+    <p><strong>From version 1.8.0 on Android and version 1.9.0 on iPhone</strong>, the Scan button also reads a shop receipt: photograph it, or choose a photo of it, and the app saves its
     products as prices at once. It uses the same camera access and the same agreement on the AI consent screen as a tag photo: if you already agreed, the app
     does not ask again.</p>
     <ul>
@@ -164,8 +164,8 @@
         <li><strong>What Pricewell receives.</strong> Only the text, and today's date, so the AI can tell which day an offer's end such as "until Sunday" means; our server does not log or
         keep the date. You see the text first and can correct it; it is sent only after you tap "Fill in the price", through
         our server in Canada to OpenAI, whose AI turns it into the form. The whole text goes, including anything you said besides the price, so say only what belongs
-        on the price. Pricewell never receives, records or keeps the sound. It does not keep the text either: the server passes it to the AI and writes no copy, and
-        the app does not save it with the price. For a spoken entry, the server's log adds only that the entry was spoken and whether it was recognised on the iPhone or
+        on the price. Pricewell never receives, records or keeps the sound. Our server does not keep the text either: it passes it to the AI and writes no copy. From version 1.9.0 on, the
+        app keeps the text of what you said in the price's Notes on your iPhone, exactly as said, including any name or number in it, until you change or delete it. For a spoken entry, the server's log adds only that the entry was spoken and whether it was recognised on the iPhone or
         by Apple. If Location is on, the place is saved with the price exactly as for a scanned tag.</li>
         <li><strong>At OpenAI.</strong> The text is handled like a tag photo: OpenAI may process it in other countries and does not use it to train its models.
         We ask OpenAI not to store the request; by default its API keeps requests in abuse-monitoring logs for up to 30 days.</li>
@@ -209,7 +209,7 @@
         the address and the name of the place. They are kept <strong>on your phone</strong>, inside the saved price, and
         Pricewell itself never sends them to our server or to the AI company. Like the rest of a saved price, they can be part of your phone's own backup
         (to iCloud or a computer on an iPhone, to your Google account on Android) and come back with it on a new phone. We never receive that backup. They are removed when you delete the price or use Delete my data.
-        The switch itself (on or off) stays when you use Delete my data. From version 1.8.0 on Android, prices from a shop receipt are the exception: no place is
+        The switch itself (on or off) stays when you use Delete my data. From version 1.8.0 on Android and version 1.9.0 on iPhone, prices from a shop receipt are the exception: no place is
         saved with them (see "Shop receipts" above).</li>
         <li><strong>The address lookup.</strong> To turn the coordinates into an address, the app uses the phone's own map service (Apple's on an iPhone, Google's
         on Android), which receives the coordinates for that lookup under its own privacy policy. If it can't be reached, the app keeps the coordinates only.</li>
@@ -291,7 +291,7 @@
     <h2>Purchases</h2>
     <p>You can buy "Remove ads" (once) or a Pro subscription (monthly or yearly) in Pricewell. On an iPhone, Apple takes the
     payment and keeps your payment details: we never see your card or your Apple ID. On Android, Google Play takes the payment and keeps your payment details:
-    we never see your card or your Google Play payment details. Pro gives you more AI scans each month and removes the ads; "Remove ads" only removes the ads. From version 1.8.0 on Android, Pro also gives more shop receipts each month.
+    we never see your card or your Google Play payment details. Pro gives you more AI scans each month and removes the ads; "Remove ads" only removes the ads. From version 1.8.0 on Android and version 1.9.0 on iPhone, Pro also gives more shop receipts each month.
     A subscription is managed in the store where you bought it, and Restore finds your subscription and Remove ads bought with your Apple ID or your Google account.</p>
     <ul>
         <li><strong>RevenueCat.</strong> To know what you bought, the app uses RevenueCat, a payment service. RevenueCat receives your purchase information from Apple or Google Play (what you
@@ -305,7 +305,7 @@
         cost record of each tag reading (see below) also notes whether the reading was on the Pro plan; it holds no ID.</li>
         <li><strong>Ads.</strong> With "Remove ads" or Pro, the app shows no ad, and from the next time it starts it does not start Google's ad code at all.</li>
         <li><strong>Buying the developer a coffee.</strong> From version 1.7.0 on, on Android, you can also buy the developer a coffee: an optional one-time purchase in three sizes that unlocks
-        nothing and removes no ads. Google Play takes the payment; we never see your card or your Google Play payment details. RevenueCat receives the purchase (which size and when) under the
+        nothing and removes no ads. It is not offered on iPhone. Google Play takes the payment; we never see your card or your Google Play payment details. RevenueCat receives the purchase (which size and when) under the
         same random purchase ID as above, and Delete my data removes it at RevenueCat with the rest. A coffee is used up when you buy it, so it cannot be restored. Google Play keeps its own record.</li>
         <li><strong>Deleting your data.</strong> Delete my data also deletes your customer at RevenueCat. It does <strong>not</strong> cancel a subscription: your subscription stays with
         Apple and keeps renewing until you cancel it in your Apple ID's subscriptions. A subscription bought on Android stays with Google Play and keeps renewing until
@@ -318,9 +318,9 @@
     <!-- Apple Watch (watch-app F10-AC4). Version-qualified; iPhone with an Apple Watch only. Publish ONLY with the build that contains the watch app. The wording is tied to the
          snapshot's allow-lists (list/watchSnapshot.ts TOP_KEYS and ITEM_KEYS) by __tests__/app/privacyTies.test.ts. -->
     <h2>Apple Watch</h2>
-    <p>From the version that has the Apple Watch app, on an iPhone with an Apple Watch paired to it, your iPhone sends your shopping list to your watch over Apple's watch
+    <p>From version 1.9.0 on, on an iPhone with an Apple Watch paired to it, your iPhone sends your shopping list to your watch over Apple's watch
     connection: item names, quantities, which items are checked and when each one last changed, the last price with its store and marks, the list's totals, the words of the screen in your
-    language, and the data that keeps the two in step (a random number for each item, a random list number and counters). None of it passes through Pricewell's server, and the watch app has no ads and no AI.
+    language, and the data that keeps the two in step (a random number for each item, a random list number and counters). None of it passes through Pricewell's server, and the watch app has no ads and no AI. The notes, codes, photos and places of your saved prices are not sent to the watch.
     Delete my data removes the watch's copy the next time the watch connects.</p>
 
     <h2>Your anonymous ID and the free limit</h2>
@@ -409,13 +409,13 @@
         as part of your account if Apple or Google shares them (see "Your account" above), and we never ask you to type them. A receipt photo that you choose to have read goes as it is, with anything printed on it (see "Shop receipts" above)</li>
         <li>your location, on our servers. The place you allow is kept on your phone, and in your phone's own backup if you make one (see "Location and stores" above). (Google may estimate a
         coarse location from your IP address to serve an ad; see Advertising below.)</li>
-        <li>your contacts or health data, or your photo library. On an iPhone or an Android phone, the app listens through the microphone only while you say a price, and you see what was heard before anything is sent (see "Saying a price (iPhone)" and "Saying a price (Android)" below); it never listens at any other time. The app can open your camera to photograph a price tag or, from version 1.8.0 on Android, a shop receipt (see "Tag photos and AI" and "Shop receipts" above); it never reads your photo library: when you choose a photo, the system's own picker hands the app only the photo you pick.</li>
+        <li>your contacts or health data, or your photo library. On an iPhone or an Android phone, the app listens through the microphone only while you say a price, and you see what was heard before anything is sent (see "Saying a price (iPhone)" and "Saying a price (Android)" below); it never listens at any other time. The app can open your camera to photograph a price tag or, from version 1.8.0 on Android and version 1.9.0 on iPhone, a shop receipt (see "Tag photos and AI" and "Shop receipts" above); it never reads your photo library: when you choose a photo, the system's own picker hands the app only the photo you pick.</li>
         <li>usage analytics or crash reports of our own. The app contains no analytics, telemetry
         or crash-reporting SDK of our own, apart from the companies named on this page (see Advertising below for what Google's ad SDK collects,
         and "Purchases" for RevenueCat).</li>
     </ul>
     <p>The permissions the app asks for are, on an iPhone, Apple's tracking permission (see Tracking below) and, on both phones, camera access (the first time you open the camera screen,
-    only to photograph a price tag or, from version 1.8.0 on Android, a shop receipt). It also asks for location access while you use the app (to remember the store: from version 1.6.0 on at your third photographed or spoken price, or when you tap “Turn on” by the Store field. Earlier versions ask the first time you scan; see "Location and stores"). On an iPhone, it asks for microphone and speech recognition access the first time you say a price, and never earlier (see "Saying a price (iPhone)"); on Android it asks for microphone access the first time you start listening, and never earlier (see "Saying a price (Android)"). It never asks for contacts, photo-library or notification access, or for location in the background. The app also uses short vibrations (haptics) and sounds, which need no permission.</p>
+    only to photograph a price tag or, from version 1.8.0 on Android and version 1.9.0 on iPhone, a shop receipt). It also asks for location access while you use the app (to remember the store: from version 1.6.0 on at your third photographed or spoken price, or when you tap “Turn on” by the Store field. Earlier versions ask the first time you scan; see "Location and stores"). On an iPhone, it asks for microphone and speech recognition access the first time you say a price, and never earlier (see "Saying a price (iPhone)"); on Android it asks for microphone access the first time you start listening, and never earlier (see "Saying a price (Android)"). It never asks for contacts, photo-library or notification access, or for location in the background. The app also uses short vibrations (haptics) and sounds, which need no permission.</p>
 
     <h2>If you email us</h2>
     <p>If you email us for support or to report an ad, we receive your email address and what you
