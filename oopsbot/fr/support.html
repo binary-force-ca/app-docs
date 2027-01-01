@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Oops Bot - Assistance</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; max-width: 760px; color: #26233F; }
+        h1 { color: #3F46C8; }
+        h2 { color: #3F46C8; margin-top: 32px; font-size: 1.25em; }
+        h3 { margin-top: 24px; font-size: 1.05em; }
+        a { color: #3F46C8; }
+        .lead { background: #ECEAFB; border-left: 4px solid #3F46C8; padding: 12px 16px; }
+        .warn { background: #fffbeb; border-left: 4px solid #d97706; padding: 12px 16px; }
+        @media (max-width: 600px) { body { margin: 20px; } }
+    </style>
+</head>
+<body>
+    <h1>Oops Bot - Assistance</h1>
+    <p class="langs" style="font-size: 0.9em"><a href="../support.html" hreflang="en" lang="en">English</a> · <a href="../ru/support.html" hreflang="ru" lang="ru">Русский</a> · <strong>Français</strong> · <a href="../es/support.html" hreflang="es" lang="es">Español</a> · <a href="../pt-BR/support.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> · <a href="../de/support.html" hreflang="de" lang="de">Deutsch</a> · <a href="../ja/support.html" hreflang="ja" lang="ja">日本語</a> · <a href="../zh-Hans/support.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../ko/support.html" hreflang="ko" lang="ko">한국어</a> · <a href="../it/support.html" hreflang="it" lang="it">Italiano</a> · <a href="../hi/support.html" hreflang="hi" lang="hi">हिन्दी</a></p>
+
+    <p class="lead">Besoin d’aide, un bug à signaler ou une suggestion à faire ?
+    Écrivez à <a href="mailto:binary.force.ca@gmail.com">binary.force.ca@gmail.com</a>.
+    Je lis chaque message et je réponds en général en quelques jours.</p>
+
+    <p>Quand vous signalez un problème, il est utile d’indiquer le modèle de votre téléphone, sa version d’iOS ou d’Android
+    et ce que vous faisiez quand c’est arrivé.</p>
+
+    <h2>Questions fréquentes</h2>
+
+    <h3>Que sont les médailles et les Oopseries rares ?</h3>
+    <p>À partir de la version 2.3.0, sur iPhone et sur les téléphones Android, il y a 36 médailles. Touchez une médaille sur l’écran « Succès » pour voir comment
+    l’obtenir, et touchez une Oopserie pour voir comment la trouver. Six Oopseries rares se cachent sur Affûté et Génie. La plupart des nouvelles médailles ont droit à leur propre
+    écran entier, qu’un toucher referme.</p>
+
+    <h3>Comment jouer ?</h3>
+    <p>Touchez une case vide pour poser votre pion. Oops réfléchit un instant, puis pose le sien.
+    Trois pions identiques alignés, à l’horizontale, à la verticale ou en diagonale, font gagner. Si la grille se remplit sans
+    aucune ligne, c’est une égalité. Touchez <strong>Nouvelle partie</strong> pour rejouer. Votre score se trouve en haut de la grille, de part et d’autre du visage d’Oops
+    (avant la version 2.0.0, sous sa bulle).</p>
+
+    <h3>Pourquoi est-il si facile de battre Oops ?</h3>
+    <p>À partir de la version 2.1.0 sur téléphone, et à partir de la version 2.5.0 sur l’Apple Watch, ceci décrit le niveau <strong>Alerte</strong>.
+    Sur un téléphone, c’est là que le jeu commence ; sur l’Apple Watch, le jeu commence au niveau <strong>Affûté</strong>, plus difficile.
+    Les autres niveaux sont présentés plus bas.</p>
+    <p>C’est voulu. À partir de la version 1.2.0 (sur l’Apple Watch aussi), Oops joue exprès la plupart de ses coups au hasard, et ne prétend pas
+    le contraire. Il saisit une victoire quand il en voit une et bloque votre case gagnante environ une fois sur deux, et le reste du temps il choisit
+    une case au hasard. Dans les versions précédentes, Oops choisissait une case vide au hasard, exprès aussi. Il n’est pas
+    en panne : Oops Bot se veut un jeu détendu que vous pouvez généralement gagner, avec un robot beau joueur. Oops gagne tout de même
+    de temps en temps, quand ses coups au hasard tombent bien.</p>
+
+    <h3>Quels sont les niveaux d’Oops ?</h3>
+    <p>À partir de la version 2.1.0 sur iPhone et sur les téléphones Android, et à partir de la version 2.5.0 sur l’Apple Watch. Sur un téléphone, ouvrez les réglages avec
+    la roue dentée dans le coin supérieur droit ; sur la montre, touchez <strong>...</strong>. Choisissez ensuite sous <strong>Niveau d’Oops</strong> :</p>
+    <ul>
+        <li><strong>Endormi</strong> : il prend une case vide quelconque, au hasard.</li>
+        <li><strong>Alerte</strong> (niveau de départ sur un téléphone) : il prend une victoire quand il en voit une et bloque la vôtre environ une fois sur deux.</li>
+        <li><strong>Affûté</strong> (niveau de départ sur la montre) : il prend ses victoires, bloque les vôtres et joue généralement le meilleur coup. Il fait encore des erreurs.</li>
+        <li><strong>Génie</strong> : il se trompe rarement. Une égalité est un bon résultat ; une victoire est rare, et sur un téléphone elle rapporte une médaille.</li>
+    </ul>
+    <p>Oops retient aussi jusqu’à quatre coups qui l’ont fait perdre face à vous, et sur Affûté et Génie il ne les rejoue pas tant qu’il
+    les retient. <strong>Effacer les stats</strong> les lui fait oublier. La montre et le téléphone retiennent chacun les leurs. Sur Affûté et Génie, il porte un bandeau. Les changements s’appliquent à une nouvelle grille, jamais en cours de partie. Si <strong>Oops s’applique à fond</strong> était activé, votre niveau est désormais Affûté.</p>
+
+    <h3>À quoi servait « Oops s’applique à fond » ?</h3>
+    <p>C’était un interrupteur dans les réglages avant la version 2.1.0. À partir de la version 1.2.0, quand il est activé,
+    Oops prend ses victoires, bloque les vôtres et vise le centre et les coins. (Dans la version 1.0.0 pour Android, il saisit une victoire quand il en voit une et bloque parfois la vôtre.)
+    L’application pour Apple Watch n’a jamais eu cet interrupteur ; ses niveaux sont arrivés avec la version 2.5.0.</p>
+
+    <h3>Puis-je jouer avec un ami ?</h3>
+    <p>Oui, à partir de la version 1.2.0, sur iPhone et sur les téléphones Android (pas sur l’Apple Watch). Ouvrez les réglages avec la roue dentée et, sous
+    <strong>Jouer avec</strong>, choisissez <strong>Un ami</strong>. Vous vous passez le téléphone à tour de rôle : X commence, X et O ont chacun leur couleur,
+    et Oops reste à l’écran comme animateur, annonçant à qui c’est le tour et tenant le score de la session. Ce score n’est pas enregistré :
+    fermer l’application le remet à zéro, et il ne s’ajoute jamais à votre propre score contre Oops. Choisissez <strong>Oops</strong> pour rejouer contre
+    le robot.</p>
+
+    <h3>Puis-je jouer les O, ou laisser Oops commencer ?</h3>
+    <p>Oui. Dans les réglages, <strong>Ton pion</strong> permet de choisir X ou O, et <strong>Qui commence</strong> permet de choisir
+    Toi, Oops ou Tour à tour. Vos pions et ceux d’Oops ont chacun leur couleur, quelle que soit la lettre que vous
+    jouez, et X et O se distinguent aussi par leur forme. Avant la version 2.0.0, les vôtres sont indigo et ceux d’Oops corail ; à partir de la 2.0.0, les couleurs
+    suivent l’apparence et le thème de plateau que vous avez choisis.</p>
+
+    <h3>À quoi sert « Vibration » ?</h3>
+    <p>Quand <strong>Vibration</strong> est activé dans les réglages, vous sentez une légère impulsion lorsque vous posez un pion et une
+    vibration à la fin d’une partie. Désactivez-le et l’application cesse complètement d’utiliser le retour haptique. S’il est activé et que vous
+    ne sentez rien, vérifiez que les vibrations sont activées dans les réglages « Sons et vibrations » de votre iPhone, ou,
+    sur Android, dans Paramètres › Son et vibreur › Vibration et retour haptique.</p>
+
+    <h3>Pas de son ?</h3>
+    <p>À partir de la version 1.2.0, sur iPhone et sur les téléphones Android (pas sur l’Apple Watch), Oops émet de petits sons pour vos pions, ses coups et la fin d’une partie. Si vous n’entendez rien, vérifiez que
+    <strong>Réglages › Son</strong> dans l’application n’est pas sur <strong>Coupé</strong> (la valeur de départ est <strong>Doux</strong> ; <strong>Fort</strong> est plus fort).
+    Sur iPhone, les sons suivent le commutateur Sonnerie/Silence sur le côté : placez-le sur Sonnerie et montez le volume.
+    Sur Android, les sons suivent le volume multimédia : montez-le avec une touche de volume pendant que le jeu est à l’écran. Les sons se mêlent à votre musique
+    et ne la mettent jamais en pause.</p>
+
+    <h3>Comment remettre mon score à zéro ?</h3>
+    <p>À partir de la version 2.0.0, sur iPhone et sur les téléphones Android, ouvrez les réglages, puis <strong>Statistiques</strong>, et touchez
+    <strong>Effacer les stats</strong>. Votre score et vos séries reviennent à zéro. Avant la version 2.3.0, votre collection de
+    pièces et vos réglages sont conservés. <strong>À partir de la version 2.3.0, cela efface aussi toutes vos médailles et toutes vos Oopseries</strong>, et Oops oublie
+    vos astuces ; vos réglages et tout ce que vous avez acheté sont conservés. Impossible de revenir en arrière.
+    Sur l’Apple Watch, à partir de la version 2.5.0, touchez <strong>...</strong>, puis <strong>Effacer les stats</strong> en bas du
+    menu : le score et les séries de la montre reviennent à zéro, Oops y oublie vos astuces, et vos réglages sont conservés.
+    Dans les versions plus anciennes (avant la 2.0.0 sur téléphone, avant la 2.5.0 sur l’Apple Watch), supprimez l’application et réinstallez-la, ce qui réinitialise aussi vos réglages. Une sauvegarde
+    de l’appareil peut faire revenir d’anciennes données.</p>
+
+    <h3>Quelles langues parle Oops Bot ?</h3>
+    <p>À partir de la version 2.0.0 : anglais, russe, français, espagnol, portugais du Brésil, allemand, japonais, chinois simplifié, coréen,
+    italien et hindi. Sur iPhone et Android, il suit la langue de votre téléphone, et vous pouvez en choisir une autre dans
+    <strong>Réglages › Langue</strong>. L’application pour Apple Watch suit la langue de la montre. Les versions précédentes sont uniquement en anglais.</p>
+
+    <h3>Mon score est-il sauvegardé ?</h3>
+    <div class="warn"><p><strong>Pas par nous.</strong> Votre score et vos réglages sont enregistrés uniquement sur votre
+    téléphone. Il n’y a pas de compte et nous n’exploitons aucun serveur : nous ne pouvons donc pas les voir, et nous ne pouvons pas non plus
+    les récupérer pour vous. <strong>Supprimer l’application les supprime.</strong> Si votre iPhone se sauvegarde
+    sur iCloud, ou votre téléphone Android sur votre compte Google, les données d’Oops Bot peuvent
+    être incluses dans cette sauvegarde, et un nouveau téléphone configuré à partir d’elle peut faire revenir votre score.</p></div>
+
+    <h3>Pourquoi y a-t-il une publicité ? Puis-je la retirer ?</h3>
+    <p>Oops Bot est gratuit et financé par une petite bannière en bas de l’écran. À partir de la version 1.2.0, si vous voulez faire une pause,
+    touchez « Vidéo : masquer la pub » sous la grille (juste au-dessus de la bannière, une fois celle-ci chargée) : une courte vidéo, et
+    la bannière reste masquée jusqu’à la fermeture de l’application. Fermer l’application la fait revenir, et fermer la vidéo avant la fin ne change rien.
+    À partir de la 1.2.0, la bannière peut afficher des publicités correspondant à vos centres d’intérêt si vous l’autorisez (question d’Apple sur iPhone, formulaire de Google dans l’EEE, au Royaume-Uni et
+    en Suisse) ; sinon, elle affiche des publicités non personnalisées. Dans la version 1.0.0 pour Android, la bannière est la seule publicité, elle reste à l’écran, et
+    chaque demande de publicité est destinée aux enfants, classée G et non personnalisée. L’application pour Apple Watch n’a pas de publicité. La
+    <a href="./">politique de confidentialité</a> explique les détails.</p>
+
+    <h3>Puis-je supprimer les publicités pour de bon ?</h3>
+    <p>Oui, sur iPhone à partir de la version 2.5.0 et sur Android à partir de la version 2.3.0 : ouvrez les réglages et, sous <strong>Publicités</strong>, touchez
+    <strong>Supprimer les pubs</strong>. C’est un seul paiement via l’App Store ou Google Play, pas un abonnement. L’application pour Apple Watch n’a
+    pas de publicité.</p>
+
+    <h3>J’ai acheté « Supprimer les pubs » et les publicités sont revenues</h3>
+    <p>Vérifiez que le téléphone est connecté au compte avec lequel vous avez fait l’achat (votre compte Apple sur iPhone, votre compte Google sur
+    Android), connectez-vous à Internet, puis touchez <strong>Réglages › Publicités › Restaurer les achats</strong>. Si cela ne suffit pas, écrivez-nous
+    avec le numéro de commande figurant sur le reçu d’Apple ou de Google Play. Un paiement encore en attente d’approbation supprime les publicités dès
+    que la boutique le confirme.</p>
+
+    <h3>Qu’est-ce que « Offrir un café au développeur » ?</h3>
+    <p>Sur iPhone à partir de la version 2.5.0 et sur Android à partir de la version 2.3.0, une ligne des réglages propose trois achats uniques de remerciement.
+    Un café ne débloque rien, ne supprime pas les publicités et ne peut pas être restauré. Les remboursements sont traités par la boutique par laquelle vous avez payé, Apple
+    ou Google Play.</p>
+
+    <h3>J’ai vu une publicité qui semble poser problème. Comment la signaler ?</h3>
+    <p>Ouvrez les réglages (la roue dentée), faites défiler jusqu’à <strong>À propos</strong> et touchez <strong>Signaler une pub</strong>.
+    Votre application d’e-mail s’ouvre avec un message à notre intention. Dites-nous ce que montrait la publicité et quand vous l’avez vue ; une
+    capture d’écran aide. Si aucune application d’e-mail ne s’ouvre, écrivez directement à
+    <a href="mailto:binary.force.ca@gmail.com">binary.force.ca@gmail.com</a>.</p>
+
+    <h3>Le jeu fonctionne-t-il hors ligne ?</h3>
+    <p>Oui. Seuls les publicités, les achats facultatifs et, à partir de la version 2.2.0, la recherche d’une version plus récente nécessitent une connexion. Sans connexion, le jeu fonctionne
+    de la même façon et l’espace en bas reste vide.</p>
+
+    <h3>Pourquoi Oops Bot me demande-t-il de mettre à jour ?</h3>
+    <p>À partir de la version 2.2.0, l’application peut vous indiquer qu’une version plus récente est prête. « Plus tard » ferme le message, qui revient au bout d’une
+    semaine, ou plus tôt s’il existe une version encore plus récente. Il arrive rarement qu’une ancienne version ne puisse plus être prise en charge : l’application affiche alors « Il est temps de
+    mettre à jour » et il vous faut la version plus récente pour continuer à jouer. Votre score et vos réglages restent sur votre téléphone dans les deux cas. Après la mise à jour,
+    ou si vous pensez que le message est erroné, touchez <strong>Revérifier</strong> (une connexion est nécessaire), et écrivez-nous s’il reste affiché.</p>
+
+    <h3>Oops Bot me suit-il ?</h3>
+    <p>La version 1.0.0 pour Android ne pose jamais de question sur le suivi et ne vous suit jamais. À partir de la version 1.2.0, cela dépend de votre téléphone.</p>
+    <p><strong>iPhone :</strong> seulement si vous l’acceptez. Après que vous avez gagné une partie ou terminé deux parties, le prochain toucher sur « Nouvelle partie » affiche un écran d’Oops, dont le
+    bouton « Continuer » mène à la question d’Apple sur le suivi. Autorisez-le et la bannière pourra correspondre à vos centres d’intérêt ; choisissez « Demander à l’app de ne pas suivre mes activités » et elle
+    reste non personnalisée. L’application ne redemande jamais, et vous pouvez changer d’avis dans les Réglages d’iOS, « Confidentialité et sécurité », « Suivi ».</p>
+    <p><strong>Android :</strong> il n’y a pas de question dans l’application. En dehors de l’EEE, du Royaume-Uni et de la Suisse, la bannière peut utiliser l’identifiant publicitaire d’Android
+    pour correspondre à vos centres d’intérêt. Vous pouvez réinitialiser cet identifiant ou désactiver la personnalisation des annonces dans les paramètres Android, sous « Confidentialité », « Annonces » (la ligne Réglages, À propos,
+    Publicités personnalisées de l’application y mène). Dans l’EEE, au Royaume-Uni et en Suisse, c’est le formulaire de consentement de Google qui décide.</p>
+    <p>L’application n’a ni compte ni outil d’analyse qui nous soit propre. Consultez la <a href="./">politique de confidentialité</a> pour savoir ce que collecte le SDK publicitaire de Google.</p>
+
+    <h3>Que sont les « Choix de confidentialité » dans les réglages ?</h3>
+    <p>À partir de la version 1.2.0, dans l’EEE, au Royaume-Uni et en Suisse (et dans certains États américains), Réglages, À propos affiche une ligne « Choix de confidentialité ». Elle ouvre les options
+    de confidentialité de Google, où vous pouvez modifier votre consentement aux publicités quand vous le souhaitez. Si vous ne la voyez pas, votre région n’en a pas besoin.</p>
+
+    <h3>Le jeu fonctionne-t-il avec VoiceOver ?</h3>
+    <p>Oui. Chaque case a un libellé, par exemple « Ligne 1, colonne 2, vide », et les coups d’Oops ainsi que le
+    résultat de chaque partie sont annoncés. Quand « Réduire les animations » est activé, les animations d’Oops sont désactivées.</p>
+
+    <h3>Le jeu fonctionne-t-il sur Android ?</h3>
+    <p>Oui, sur les téléphones Android, avec le même jeu, les mêmes réglages et le même score. Quelques points fonctionnent à la manière d’Android :</p>
+    <ul>
+        <li>Le bouton ou le geste <strong>Retour</strong> ferme les réglages. Sur l’écran de jeu, il met l’application
+        à l’arrière-plan, et votre partie est toujours là à votre retour.</li>
+        <li>TalkBack lit les mêmes libellés que VoiceOver, et les coups d’Oops et les résultats sont annoncés.
+        Quand <strong>Supprimer les animations</strong> est activé (Paramètres › Accessibilité), les animations d’Oops sont
+        désactivées.</li>
+        <li>Modifier la taille de la police, la taille de l’affichage ou le texte en gras pendant qu’une partie est en cours
+        recommence cette partie (avant la version 2.0.0, changer de langue aussi). Votre score et vos réglages sont conservés.</li>
+        <li>L’application ne demande aucune autorisation pendant son utilisation. À partir de la version 1.2.0, en dehors de l’EEE, du Royaume-Uni et de la Suisse, elle utilise l’identifiant publicitaire d’Android pour que la bannière puisse correspondre à vos centres d’intérêt ; vous pouvez le réinitialiser ou refuser dans les paramètres Android, « Confidentialité », « Annonces ».</li>
+    </ul>
+
+    <h2>Confidentialité</h2>
+    <p>Consultez la <a href="./">politique de confidentialité</a>.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:binary.force.ca@gmail.com">binary.force.ca@gmail.com</a><br>
+    Conditions d’utilisation : <a href="terms.html">Conditions d’utilisation</a></p>
+    <p>Binary Force Innovations Corporation : <a href="https://binaryforce.ca/">binaryforce.ca</a></p>
+</body>
+</html>
